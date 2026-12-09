@@ -1,0 +1,278 @@
+
+[1;34m==> Proyecto, región y zona por defecto[0m
+Updated property [core/project].
+API [compute.googleapis.com] not enabled on project [asr-p4-inigo-510106]. Would you like to enable and 
+retry (this will take a few minutes)? (y/N)?  
+Enabling service [compute.googleapis.com] on project [asr-p4-inigo-510106]...
+Operation "operations/acf.p2-231798264180-fd71c9c4-c572-4ce5-b05e-839426be96b8" finished successfully.
+Updated property [compute/region].
+Updated property [compute/zone].
+
+[1;34m==> Habilitando APIs (solo tarda la primera vez)[0m
+Operation "operations/acf.p2-231798264180-a5f5d0da-d23c-4f8b-b8bb-2e40386e38a9" finished successfully.
+
+[1;34m==> Cloud Router + Cloud NAT (asr-p08-router / asr-p08-nat)[0m
+Creating router [asr-p08-router]...
+.......done.
+NAME            REGION             NETWORK
+asr-p08-router  europe-southwest1  default
+Creating NAT [asr-p08-nat] in router [asr-p08-router]...
+........done.
+
+[1;34m==> Creando el clúster asr-k8s-p08 (tarda ~10 min)[0m
+Creating cluster asr-k8s-p08 in europe-southwest1-b...
+..................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................done.
+Created [https://container.googleapis.com/v1/projects/asr-p4-inigo-510106/zones/europe-southwest1-b/clusters/asr-k8s-p08].
+To inspect the contents of your cluster, go to: https://console.cloud.google.com/kubernetes/workload_/gcloud/europe-southwest1-b/asr-k8s-p08?project=asr-p4-inigo-510106
+kubeconfig entry generated for asr-k8s-p08.
+NAME         LOCATION             MASTER_VERSION      MASTER_IP      MACHINE_TYPE  NODE_VERSION        NUM_NODES  STATUS   STACK_TYPE
+asr-k8s-p08  europe-southwest1-b  1.37.1-gke.2097002  34.175.39.100  e2-medium     1.37.1-gke.2097002  1          RUNNING  IPV4
+
+[1;34m==> Credenciales para kubectl[0m
+Fetching cluster endpoint and auth data.
+kubeconfig entry generated for asr-k8s-p08.
+NAME                                         STATUS   ROLES    AGE   VERSION               INTERNAL-IP   EXTERNAL-IP   OS-IMAGE                             KERNEL-VERSION     CONTAINER-RUNTIME
+gke-asr-k8s-p08-default-pool-f80abc2c-03zk   Ready    <none>   30s   v1.37.1-gke.2097002   10.204.0.2    <none>        Container-Optimized OS from Google   6.18.53+ (amd64)   containerd://2.4.1
+
+[1;34m==> Artifact Registry (asr-registry)[0m
+Create request issued for: [asr-registry]
+Waiting for operation [projects/asr-p4-inigo-510106/locations/europe-southwest1/operations/57e711b4-eee7-4333-9c62-71432bb29277] to complete...
+.....................................................................done.
+Created repository [asr-registry].
+Adding credentials for: europe-southwest1-docker.pkg.dev
+Docker configuration file updated.
+Updated IAM policy for project [asr-p4-inigo-510106].
+
+[1;34m==> Construyendo y subiendo europe-southwest1-docker.pkg.dev/asr-p4-inigo-510106/asr-registry/asr-flask:v1[0m
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 30B
+#1 transferring dockerfile: 893B 0.0s done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for docker.io/library/python:3.12-slim
+#2 DONE 1.9s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.1s
+
+#4 [internal] load build context
+#4 DONE 0.0s
+
+#5 [1/7] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#5 resolve docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016 0.1s done
+#5 DONE 0.5s
+
+#4 [internal] load build context
+#4 transferring context: 2.93kB 0.0s done
+#4 DONE 0.2s
+
+#5 [1/7] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#5 sha256:286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233 248B / 248B 0.2s
+#5 sha256:286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233 248B / 248B 0.2s done
+#5 sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 0B / 1.29MB 0.3s
+#5 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 0B / 12.12MB 0.2s
+#5 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 0B / 29.84MB 0.2s
+#5 sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 1.05MB / 1.29MB 0.5s
+#5 sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 1.29MB / 1.29MB 0.6s done
+#5 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 2.10MB / 12.12MB 0.8s
+#5 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 4.19MB / 12.12MB 0.9s
+#5 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 2.10MB / 29.84MB 0.8s
+#5 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 6.29MB / 12.12MB 1.1s
+#5 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 7.34MB / 12.12MB 1.2s
+#5 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 5.24MB / 29.84MB 1.1s
+#5 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 9.44MB / 12.12MB 1.4s
+#5 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 7.34MB / 29.84MB 1.2s
+#5 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 12.12MB / 12.12MB 1.5s
+#5 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 12.12MB / 12.12MB 1.6s done
+#5 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 14.68MB / 29.84MB 1.7s
+#5 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 17.83MB / 29.84MB 1.8s
+#5 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 22.02MB / 29.84MB 2.0s
+#5 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 24.12MB / 29.84MB 2.1s
+#5 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 27.26MB / 29.84MB 2.3s
+#5 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 29.84MB / 29.84MB 2.4s done
+#5 extracting sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861
+#5 extracting sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 2.6s done
+#5 DONE 5.6s
+
+#5 [1/7] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#5 extracting sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6
+#5 extracting sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 0.3s done
+#5 DONE 5.9s
+
+#5 [1/7] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#5 extracting sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712
+#5 extracting sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 1.3s done
+#5 DONE 7.2s
+
+#5 [1/7] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#5 extracting sha256:286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233 0.1s done
+#5 DONE 7.3s
+
+#6 [2/7] WORKDIR /usr/src/app
+#6 DONE 0.6s
+
+#7 [3/7] COPY requirements.txt .
+#7 DONE 0.2s
+
+#8 [4/7] RUN pip install --no-cache-dir -r requirements.txt
+#8 4.012 Collecting flask (from -r requirements.txt (line 1))
+#8 4.094   Downloading flask-3.1.3-py3-none-any.whl.metadata (3.2 kB)
+#8 4.213 Collecting redis (from -r requirements.txt (line 2))
+#8 4.232   Downloading redis-8.2.0-py3-none-any.whl.metadata (18 kB)
+#8 4.304 Collecting gunicorn (from -r requirements.txt (line 3))
+#8 4.324   Downloading gunicorn-27.0.1-py3-none-any.whl.metadata (5.6 kB)
+#8 4.370 Collecting blinker>=1.9.0 (from flask->-r requirements.txt (line 1))
+#8 4.443   Downloading blinker-1.9.0-py3-none-any.whl.metadata (1.6 kB)
+#8 4.513 Collecting click>=8.1.3 (from flask->-r requirements.txt (line 1))
+#8 4.581   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+#8 4.616 Collecting itsdangerous>=2.2.0 (from flask->-r requirements.txt (line 1))
+#8 4.671   Downloading itsdangerous-2.2.0-py3-none-any.whl.metadata (1.9 kB)
+#8 4.709 Collecting jinja2>=3.1.2 (from flask->-r requirements.txt (line 1))
+#8 4.729   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+#8 4.924 Collecting markupsafe>=2.1.1 (from flask->-r requirements.txt (line 1))
+#8 5.022   Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+#8 5.082 Collecting werkzeug>=3.1.0 (from flask->-r requirements.txt (line 1))
+#8 5.126   Downloading werkzeug-3.1.9-py3-none-any.whl.metadata (4.1 kB)
+#8 5.172 Downloading flask-3.1.3-py3-none-any.whl (103 kB)
+#8 5.229 Downloading redis-8.2.0-py3-none-any.whl (732 kB)
+#8 5.282    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 732.9/732.9 kB 25.3 MB/s eta 0:00:00
+#8 5.389 Downloading gunicorn-27.0.1-py3-none-any.whl (263 kB)
+#8 5.473 Downloading blinker-1.9.0-py3-none-any.whl (8.5 kB)
+#8 5.498 Downloading click-8.5.1-py3-none-any.whl (126 kB)
+#8 5.549 Downloading itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+#8 5.575 Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+#8 5.595 Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+#8 5.613 Downloading werkzeug-3.1.9-py3-none-any.whl (228 kB)
+#8 5.689 Installing collected packages: redis, markupsafe, itsdangerous, gunicorn, click, blinker, werkzeug, jinja2, flask
+#8 8.599 Successfully installed blinker-1.9.0 click-8.5.1 flask-3.1.3 gunicorn-27.0.1 itsdangerous-2.2.0 jinja2-3.1.6 markupsafe-3.0.4 redis-8.2.0 werkzeug-3.1.9
+#8 8.601 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#8 8.846 
+#8 8.846 [notice] A new release of pip is available: 25.0.1 -> 26.3
+#8 8.846 [notice] To update, run: pip install --upgrade pip
+#8 DONE 9.4s
+
+#9 [5/7] COPY . .
+#9 DONE 0.2s
+
+#10 [6/7] COPY entrypoint.sh /usr/src/app/entrypoint.sh
+#10 DONE 0.1s
+
+#11 [7/7] RUN chmod +x /usr/src/app/entrypoint.sh
+#11 DONE 0.7s
+
+#12 exporting to image
+#12 exporting layers
+#12 exporting layers 3.3s done
+#12 exporting manifest sha256:788c1d547342133d3c38680e5e3b03cbd5c1aefdbdda5702ed1c6f76c9c5adc3 0.1s done
+#12 exporting config sha256:9b858643352ddf18c4e47cd1f8528c2b40c5b2eff6d06de6b83a9c3def394bce 0.0s done
+#12 exporting attestation manifest sha256:b894cbb6c39a284f8396858c0ab534f23eb83b76e65e3639072a6bf00bc590c3
+#12 exporting attestation manifest sha256:b894cbb6c39a284f8396858c0ab534f23eb83b76e65e3639072a6bf00bc590c3 0.1s done
+#12 exporting manifest list sha256:c8067148fb9424aa9a8eeadbf28aee7b6d04cc25afae811d112108e54667e27b 0.0s done
+#12 naming to europe-southwest1-docker.pkg.dev/asr-p4-inigo-510106/asr-registry/asr-flask:v1
+#12 naming to europe-southwest1-docker.pkg.dev/asr-p4-inigo-510106/asr-registry/asr-flask:v1 0.0s done
+#12 unpacking to europe-southwest1-docker.pkg.dev/asr-p4-inigo-510106/asr-registry/asr-flask:v1
+#12 unpacking to europe-southwest1-docker.pkg.dev/asr-p4-inigo-510106/asr-registry/asr-flask:v1 5.5s done
+#12 DONE 9.2s
+The push refers to repository [europe-southwest1-docker.pkg.dev/asr-p4-inigo-510106/asr-registry/asr-flask]
+30cf67d7101c: Waiting
+44136fa355b3: Waiting
+60ba053055ef: Waiting
+40748add9f4f: Waiting
+30cf67d7101c: Waiting
+44136fa355b3: Waiting
+60ba053055ef: Waiting
+40748add9f4f: Waiting
+60ba053055ef: Waiting
+40748add9f4f: Waiting
+30cf67d7101c: Waiting
+44136fa355b3: Waiting
+30cf67d7101c: Waiting
+44136fa355b3: Waiting
+60ba053055ef: Waiting
+40748add9f4f: Waiting
+30cf67d7101c: Waiting
+44136fa355b3: Waiting
+60ba053055ef: Waiting
+40748add9f4f: Waiting
+30cf67d7101c: Waiting
+44136fa355b3: Waiting
+60ba053055ef: Waiting
+40748add9f4f: Waiting
+44136fa355b3: Waiting
+60ba053055ef: Waiting
+40748add9f4f: Waiting
+30cf67d7101c: Waiting
+44136fa355b3: Waiting
+60ba053055ef: Waiting
+40748add9f4f: Waiting
+30cf67d7101c: Waiting
+30cf67d7101c: Waiting
+44136fa355b3: Waiting
+60ba053055ef: Waiting
+40748add9f4f: Waiting
+30cf67d7101c: Waiting
+44136fa355b3: Waiting
+60ba053055ef: Waiting
+40748add9f4f: Waiting
+30cf67d7101c: Waiting
+44136fa355b3: Waiting
+60ba053055ef: Waiting
+40748add9f4f: Waiting
+44136fa355b3: Waiting
+60ba053055ef: Waiting
+40748add9f4f: Waiting
+30cf67d7101c: Waiting
+40748add9f4f: Waiting
+40748add9f4f: Waiting
+40748add9f4f: Waiting
+44136fa355b3: Pushed
+40748add9f4f: Waiting
+e3e428093f5e: Waiting
+286d8c291daa: Waiting
+60ba053055ef: Pushed
+40748add9f4f: Waiting
+e3e428093f5e: Waiting
+e3e428093f5e: Waiting
+286d8c291daa: Waiting
+593e647062f8: Waiting
+30cf67d7101c: Pushed
+593e647062f8: Waiting
+e3e428093f5e: Waiting
+e83e31ae6cbe: Waiting
+e3e428093f5e: Waiting
+e83e31ae6cbe: Waiting
+593e647062f8: Waiting
+593e647062f8: Waiting
+e83e31ae6cbe: Waiting
+7c22f14baa70: Waiting
+286d8c291daa: Pushed
+593e647062f8: Waiting
+e83e31ae6cbe: Waiting
+7c22f14baa70: Waiting
+593e647062f8: Waiting
+7c22f14baa70: Waiting
+6c72683605ad: Waiting
+e83e31ae6cbe: Pushed
+4f4fb700ef54: Waiting
+6c72683605ad: Waiting
+593e647062f8: Pushed
+6c72683605ad: Waiting
+4f4fb700ef54: Waiting
+4f4fb700ef54: Waiting
+4f4fb700ef54: Waiting
+dd933a4f9803: Waiting
+4f4fb700ef54: Layer already exists
+6c72683605ad: Pushed
+dd933a4f9803: Waiting
+dd933a4f9803: Waiting
+dd933a4f9803: Waiting
+dd933a4f9803: Pushed
+7c22f14baa70: Pushed
+e3e428093f5e: Pushed
+40748add9f4f: Pushed
+v1: digest: sha256:c8067148fb9424aa9a8eeadbf28aee7b6d04cc25afae811d112108e54667e27b size: 856
+
+[1;34m==> Listo. Siguiente: bash 00-cluster/endurecer-firewall.sh[0m

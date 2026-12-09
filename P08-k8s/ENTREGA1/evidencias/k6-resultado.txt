@@ -1,0 +1,1975 @@
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+
+     execution: local
+        script: /scripts/test-script.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 150 max VUs, 7m30s max duration (incl. graceful stop):
+              * default: Up to 150 looping VUs for 7m0s over 4 stages (gracefulRampDown: 30s, gracefulStop: 30s)
+
+
+running (0m00.9s), 001/150 VUs, 7 complete and 0 interrupted iterations
+default   [   0% ] 001/150 VUs  0m00.8s/7m00.0s
+
+running (0m01.9s), 002/150 VUs, 22 complete and 0 interrupted iterations
+default   [   0% ] 002/150 VUs  0m01.8s/7m00.0s
+
+running (0m02.9s), 003/150 VUs, 45 complete and 0 interrupted iterations
+default   [   1% ] 003/150 VUs  0m02.8s/7m00.0s
+
+running (0m03.9s), 004/150 VUs, 75 complete and 0 interrupted iterations
+default   [   1% ] 004/150 VUs  0m03.8s/7m00.0s
+
+running (0m04.9s), 004/150 VUs, 113 complete and 0 interrupted iterations
+default   [   1% ] 004/150 VUs  0m04.8s/7m00.0s
+
+running (0m05.9s), 005/150 VUs, 159 complete and 0 interrupted iterations
+default   [   1% ] 005/150 VUs  0m05.8s/7m00.0s
+
+running (0m06.9s), 006/150 VUs, 214 complete and 0 interrupted iterations
+default   [   2% ] 006/150 VUs  0m06.8s/7m00.0s
+
+running (0m07.9s), 007/150 VUs, 276 complete and 0 interrupted iterations
+default   [   2% ] 007/150 VUs  0m07.8s/7m00.0s
+
+running (0m08.9s), 008/150 VUs, 346 complete and 0 interrupted iterations
+default   [   2% ] 008/150 VUs  0m08.8s/7m00.0s
+
+running (0m09.9s), 009/150 VUs, 421 complete and 0 interrupted iterations
+default   [   2% ] 009/150 VUs  0m09.8s/7m00.0s
+
+running (0m10.9s), 009/150 VUs, 507 complete and 0 interrupted iterations
+default   [   3% ] 009/150 VUs  0m10.8s/7m00.0s
+
+running (0m11.9s), 010/150 VUs, 600 complete and 0 interrupted iterations
+default   [   3% ] 010/150 VUs  0m11.8s/7m00.0s
+
+running (0m12.9s), 011/150 VUs, 701 complete and 0 interrupted iterations
+default   [   3% ] 011/150 VUs  0m12.8s/7m00.0s
+
+running (0m13.9s), 012/150 VUs, 810 complete and 0 interrupted iterations
+default   [   3% ] 012/150 VUs  0m13.8s/7m00.0s
+
+running (0m14.9s), 013/150 VUs, 924 complete and 0 interrupted iterations
+default   [   4% ] 013/150 VUs  0m14.8s/7m00.0s
+
+running (0m15.9s), 013/150 VUs, 1049 complete and 0 interrupted iterations
+default   [   4% ] 013/150 VUs  0m15.8s/7m00.0s
+
+running (0m16.9s), 014/150 VUs, 1181 complete and 0 interrupted iterations
+default   [   4% ] 014/150 VUs  0m16.8s/7m00.0s
+
+running (0m17.9s), 015/150 VUs, 1323 complete and 0 interrupted iterations
+default   [   4% ] 015/150 VUs  0m17.8s/7m00.0s
+
+running (0m18.9s), 016/150 VUs, 1467 complete and 0 interrupted iterations
+default   [   4% ] 016/150 VUs  0m18.8s/7m00.0s
+
+running (0m19.9s), 017/150 VUs, 1620 complete and 0 interrupted iterations
+default   [   5% ] 017/150 VUs  0m19.8s/7m00.0s
+
+running (0m20.9s), 018/150 VUs, 1777 complete and 0 interrupted iterations
+default   [   5% ] 018/150 VUs  0m20.8s/7m00.0s
+
+running (0m21.9s), 018/150 VUs, 1939 complete and 0 interrupted iterations
+default   [   5% ] 018/150 VUs  0m21.8s/7m00.0s
+
+running (0m22.9s), 019/150 VUs, 2124 complete and 0 interrupted iterations
+default   [   5% ] 019/150 VUs  0m22.8s/7m00.0s
+
+running (0m23.9s), 020/150 VUs, 2302 complete and 0 interrupted iterations
+default   [   6% ] 020/150 VUs  0m23.8s/7m00.0s
+
+running (0m24.9s), 021/150 VUs, 2495 complete and 0 interrupted iterations
+default   [   6% ] 021/150 VUs  0m24.8s/7m00.0s
+
+running (0m25.9s), 022/150 VUs, 2696 complete and 0 interrupted iterations
+default   [   6% ] 022/150 VUs  0m25.8s/7m00.0s
+
+running (0m26.9s), 022/150 VUs, 2906 complete and 0 interrupted iterations
+default   [   6% ] 022/150 VUs  0m26.8s/7m00.0s
+
+running (0m27.9s), 023/150 VUs, 3123 complete and 0 interrupted iterations
+default   [   7% ] 023/150 VUs  0m27.8s/7m00.0s
+
+running (0m28.9s), 024/150 VUs, 3343 complete and 0 interrupted iterations
+default   [   7% ] 024/150 VUs  0m28.8s/7m00.0s
+
+running (0m29.9s), 025/150 VUs, 3573 complete and 0 interrupted iterations
+default   [   7% ] 025/150 VUs  0m29.8s/7m00.0s
+
+running (0m30.9s), 026/150 VUs, 3797 complete and 0 interrupted iterations
+default   [   7% ] 026/150 VUs  0m30.8s/7m00.0s
+
+running (0m31.9s), 026/150 VUs, 4052 complete and 0 interrupted iterations
+default   [   8% ] 026/150 VUs  0m31.8s/7m00.0s
+
+running (0m32.9s), 027/150 VUs, 4310 complete and 0 interrupted iterations
+default   [   8% ] 027/150 VUs  0m32.8s/7m00.0s
+
+running (0m33.9s), 028/150 VUs, 4574 complete and 0 interrupted iterations
+default   [   8% ] 028/150 VUs  0m33.8s/7m00.0s
+
+running (0m34.9s), 029/150 VUs, 4841 complete and 0 interrupted iterations
+default   [   8% ] 029/150 VUs  0m34.8s/7m00.0s
+
+running (0m35.9s), 030/150 VUs, 5130 complete and 0 interrupted iterations
+default   [   9% ] 030/150 VUs  0m35.8s/7m00.0s
+
+running (0m36.9s), 031/150 VUs, 5417 complete and 0 interrupted iterations
+default   [   9% ] 031/150 VUs  0m36.8s/7m00.0s
+
+running (0m37.9s), 031/150 VUs, 5716 complete and 0 interrupted iterations
+default   [   9% ] 031/150 VUs  0m37.8s/7m00.0s
+
+running (0m38.9s), 032/150 VUs, 6028 complete and 0 interrupted iterations
+default   [   9% ] 032/150 VUs  0m38.8s/7m00.0s
+
+running (0m39.9s), 033/150 VUs, 6336 complete and 0 interrupted iterations
+default   [   9% ] 033/150 VUs  0m39.8s/7m00.0s
+
+running (0m40.9s), 034/150 VUs, 6659 complete and 0 interrupted iterations
+default   [  10% ] 034/150 VUs  0m40.8s/7m00.0s
+
+running (0m41.9s), 035/150 VUs, 6995 complete and 0 interrupted iterations
+default   [  10% ] 035/150 VUs  0m41.8s/7m00.0s
+
+running (0m42.9s), 035/150 VUs, 7333 complete and 0 interrupted iterations
+default   [  10% ] 035/150 VUs  0m42.8s/7m00.0s
+
+running (0m43.9s), 036/150 VUs, 7673 complete and 0 interrupted iterations
+default   [  10% ] 036/150 VUs  0m43.8s/7m00.0s
+
+running (0m44.9s), 037/150 VUs, 8038 complete and 0 interrupted iterations
+default   [  11% ] 037/150 VUs  0m44.8s/7m00.0s
+
+running (0m45.9s), 038/150 VUs, 8398 complete and 0 interrupted iterations
+default   [  11% ] 038/150 VUs  0m45.8s/7m00.0s
+
+running (0m46.9s), 039/150 VUs, 8759 complete and 0 interrupted iterations
+default   [  11% ] 039/150 VUs  0m46.8s/7m00.0s
+
+running (0m47.9s), 040/150 VUs, 9149 complete and 0 interrupted iterations
+default   [  11% ] 040/150 VUs  0m47.8s/7m00.0s
+
+running (0m48.9s), 040/150 VUs, 9528 complete and 0 interrupted iterations
+default   [  12% ] 040/150 VUs  0m48.8s/7m00.0s
+
+running (0m49.9s), 041/150 VUs, 9902 complete and 0 interrupted iterations
+default   [  12% ] 041/150 VUs  0m49.8s/7m00.0s
+
+running (0m50.9s), 042/150 VUs, 10300 complete and 0 interrupted iterations
+default   [  12% ] 042/150 VUs  0m50.8s/7m00.0s
+
+running (0m51.9s), 043/150 VUs, 10715 complete and 0 interrupted iterations
+default   [  12% ] 043/150 VUs  0m51.8s/7m00.0s
+
+running (0m52.9s), 044/150 VUs, 11101 complete and 0 interrupted iterations
+default   [  13% ] 044/150 VUs  0m52.8s/7m00.0s
+
+running (0m53.9s), 044/150 VUs, 11450 complete and 0 interrupted iterations
+default   [  13% ] 044/150 VUs  0m53.8s/7m00.0s
+
+running (0m54.9s), 045/150 VUs, 11889 complete and 0 interrupted iterations
+default   [  13% ] 045/150 VUs  0m54.8s/7m00.0s
+
+running (0m55.9s), 046/150 VUs, 12325 complete and 0 interrupted iterations
+default   [  13% ] 046/150 VUs  0m55.8s/7m00.0s
+
+running (0m56.9s), 047/150 VUs, 12770 complete and 0 interrupted iterations
+default   [  14% ] 047/150 VUs  0m56.8s/7m00.0s
+
+running (0m57.9s), 048/150 VUs, 13219 complete and 0 interrupted iterations
+default   [  14% ] 048/150 VUs  0m57.8s/7m00.0s
+
+running (0m58.9s), 049/150 VUs, 13687 complete and 0 interrupted iterations
+default   [  14% ] 049/150 VUs  0m58.8s/7m00.0s
+
+running (0m59.9s), 049/150 VUs, 14162 complete and 0 interrupted iterations
+default   [  14% ] 049/150 VUs  0m59.8s/7m00.0s
+
+running (1m00.9s), 051/150 VUs, 14640 complete and 0 interrupted iterations
+default   [  14% ] 051/150 VUs  1m00.8s/7m00.0s
+
+running (1m01.9s), 053/150 VUs, 15137 complete and 0 interrupted iterations
+default   [  15% ] 053/150 VUs  1m01.8s/7m00.0s
+
+running (1m02.9s), 054/150 VUs, 15651 complete and 0 interrupted iterations
+default   [  15% ] 054/150 VUs  1m02.8s/7m00.0s
+
+running (1m03.9s), 056/150 VUs, 16178 complete and 0 interrupted iterations
+default   [  15% ] 056/150 VUs  1m03.8s/7m00.0s
+
+running (1m04.9s), 058/150 VUs, 16724 complete and 0 interrupted iterations
+default   [  15% ] 058/150 VUs  1m04.8s/7m00.0s
+
+running (1m05.9s), 059/150 VUs, 17284 complete and 0 interrupted iterations
+default   [  16% ] 059/150 VUs  1m05.8s/7m00.0s
+
+running (1m06.9s), 061/150 VUs, 17859 complete and 0 interrupted iterations
+default   [  16% ] 061/150 VUs  1m06.8s/7m00.0s
+
+running (1m07.9s), 063/150 VUs, 18400 complete and 0 interrupted iterations
+default   [  16% ] 063/150 VUs  1m07.8s/7m00.0s
+
+running (1m08.9s), 064/150 VUs, 18722 complete and 0 interrupted iterations
+default   [  16% ] 064/150 VUs  1m08.8s/7m00.0s
+
+running (1m09.9s), 066/150 VUs, 19041 complete and 0 interrupted iterations
+default   [  17% ] 066/150 VUs  1m09.8s/7m00.0s
+
+running (1m10.9s), 068/150 VUs, 19448 complete and 0 interrupted iterations
+default   [  17% ] 068/150 VUs  1m10.8s/7m00.0s
+
+running (1m11.9s), 069/150 VUs, 19795 complete and 0 interrupted iterations
+default   [  17% ] 069/150 VUs  1m11.8s/7m00.0s
+
+running (1m12.9s), 071/150 VUs, 20146 complete and 0 interrupted iterations
+default   [  17% ] 071/150 VUs  1m12.8s/7m00.0s
+
+running (1m13.9s), 073/150 VUs, 20482 complete and 0 interrupted iterations
+default   [  18% ] 073/150 VUs  1m13.8s/7m00.0s
+
+running (1m14.9s), 074/150 VUs, 20874 complete and 0 interrupted iterations
+default   [  18% ] 074/150 VUs  1m14.8s/7m00.0s
+
+running (1m15.9s), 076/150 VUs, 21377 complete and 0 interrupted iterations
+default   [  18% ] 076/150 VUs  1m15.8s/7m00.0s
+
+running (1m16.9s), 078/150 VUs, 21768 complete and 0 interrupted iterations
+default   [  18% ] 078/150 VUs  1m16.9s/7m00.0s
+
+running (1m17.9s), 079/150 VUs, 22096 complete and 0 interrupted iterations
+default   [  19% ] 079/150 VUs  1m17.8s/7m00.0s
+
+running (1m18.9s), 081/150 VUs, 22509 complete and 0 interrupted iterations
+default   [  19% ] 081/150 VUs  1m18.8s/7m00.0s
+
+running (1m19.9s), 083/150 VUs, 23069 complete and 0 interrupted iterations
+default   [  19% ] 083/150 VUs  1m19.8s/7m00.0s
+
+running (1m20.9s), 084/150 VUs, 23426 complete and 0 interrupted iterations
+default   [  19% ] 084/150 VUs  1m20.8s/7m00.0s
+
+running (1m21.9s), 086/150 VUs, 23896 complete and 0 interrupted iterations
+default   [  19% ] 086/150 VUs  1m21.8s/7m00.0s
+
+running (1m22.9s), 088/150 VUs, 24364 complete and 0 interrupted iterations
+default   [  20% ] 088/150 VUs  1m22.8s/7m00.0s
+
+running (1m23.9s), 089/150 VUs, 25149 complete and 0 interrupted iterations
+default   [  20% ] 089/150 VUs  1m23.8s/7m00.0s
+
+running (1m24.9s), 091/150 VUs, 25766 complete and 0 interrupted iterations
+default   [  20% ] 091/150 VUs  1m24.8s/7m00.0s
+
+running (1m25.9s), 093/150 VUs, 26505 complete and 0 interrupted iterations
+default   [  20% ] 093/150 VUs  1m25.8s/7m00.0s
+
+running (1m26.9s), 094/150 VUs, 27318 complete and 0 interrupted iterations
+default   [  21% ] 094/150 VUs  1m26.8s/7m00.0s
+
+running (1m27.9s), 096/150 VUs, 28168 complete and 0 interrupted iterations
+default   [  21% ] 096/150 VUs  1m27.8s/7m00.0s
+
+running (1m28.9s), 097/150 VUs, 28814 complete and 0 interrupted iterations
+default   [  21% ] 097/150 VUs  1m28.8s/7m00.0s
+
+running (1m29.9s), 099/150 VUs, 29491 complete and 0 interrupted iterations
+default   [  21% ] 099/150 VUs  1m29.8s/7m00.0s
+
+running (1m30.9s), 101/150 VUs, 30273 complete and 0 interrupted iterations
+default   [  22% ] 101/150 VUs  1m30.8s/7m00.0s
+
+running (1m31.9s), 103/150 VUs, 31113 complete and 0 interrupted iterations
+default   [  22% ] 103/150 VUs  1m31.8s/7m00.0s
+
+running (1m32.9s), 104/150 VUs, 31945 complete and 0 interrupted iterations
+default   [  22% ] 104/150 VUs  1m32.8s/7m00.0s
+
+running (1m33.9s), 106/150 VUs, 32742 complete and 0 interrupted iterations
+default   [  22% ] 106/150 VUs  1m33.8s/7m00.0s
+
+running (1m34.9s), 108/150 VUs, 33693 complete and 0 interrupted iterations
+default   [  23% ] 108/150 VUs  1m34.8s/7m00.0s
+
+running (1m35.9s), 109/150 VUs, 34613 complete and 0 interrupted iterations
+default   [  23% ] 109/150 VUs  1m35.8s/7m00.0s
+
+running (1m36.9s), 111/150 VUs, 35349 complete and 0 interrupted iterations
+default   [  23% ] 111/150 VUs  1m36.8s/7m00.0s
+
+running (1m37.9s), 113/150 VUs, 36037 complete and 0 interrupted iterations
+default   [  23% ] 113/150 VUs  1m37.8s/7m00.0s
+
+running (1m38.9s), 114/150 VUs, 37042 complete and 0 interrupted iterations
+default   [  24% ] 114/150 VUs  1m38.8s/7m00.0s
+
+running (1m39.9s), 116/150 VUs, 37849 complete and 0 interrupted iterations
+default   [  24% ] 116/150 VUs  1m39.8s/7m00.0s
+
+running (1m40.9s), 118/150 VUs, 38811 complete and 0 interrupted iterations
+default   [  24% ] 118/150 VUs  1m40.8s/7m00.0s
+
+running (1m41.9s), 119/150 VUs, 39867 complete and 0 interrupted iterations
+default   [  24% ] 119/150 VUs  1m41.8s/7m00.0s
+
+running (1m42.9s), 121/150 VUs, 40931 complete and 0 interrupted iterations
+default   [  24% ] 121/150 VUs  1m42.8s/7m00.0s
+
+running (1m43.9s), 123/150 VUs, 42051 complete and 0 interrupted iterations
+default   [  25% ] 123/150 VUs  1m43.8s/7m00.0s
+
+running (1m44.9s), 124/150 VUs, 43168 complete and 0 interrupted iterations
+default   [  25% ] 124/150 VUs  1m44.8s/7m00.0s
+
+running (1m45.9s), 126/150 VUs, 44280 complete and 0 interrupted iterations
+default   [  25% ] 126/150 VUs  1m45.8s/7m00.0s
+
+running (1m46.9s), 128/150 VUs, 45414 complete and 0 interrupted iterations
+default   [  25% ] 128/150 VUs  1m46.8s/7m00.0s
+
+running (1m47.9s), 129/150 VUs, 46436 complete and 0 interrupted iterations
+default   [  26% ] 129/150 VUs  1m47.8s/7m00.0s
+
+running (1m48.9s), 131/150 VUs, 47610 complete and 0 interrupted iterations
+default   [  26% ] 131/150 VUs  1m48.8s/7m00.0s
+
+running (1m49.9s), 133/150 VUs, 48767 complete and 0 interrupted iterations
+default   [  26% ] 133/150 VUs  1m49.8s/7m00.0s
+
+running (1m50.9s), 134/150 VUs, 49902 complete and 0 interrupted iterations
+default   [  26% ] 134/150 VUs  1m50.8s/7m00.0s
+
+running (1m51.9s), 136/150 VUs, 51104 complete and 0 interrupted iterations
+default   [  27% ] 136/150 VUs  1m51.8s/7m00.0s
+
+running (1m52.9s), 138/150 VUs, 52279 complete and 0 interrupted iterations
+default   [  27% ] 138/150 VUs  1m52.8s/7m00.0s
+
+running (1m53.9s), 139/150 VUs, 53395 complete and 0 interrupted iterations
+default   [  27% ] 139/150 VUs  1m53.8s/7m00.0s
+
+running (1m54.9s), 141/150 VUs, 54615 complete and 0 interrupted iterations
+default   [  27% ] 141/150 VUs  1m54.8s/7m00.0s
+
+running (1m55.9s), 143/150 VUs, 55819 complete and 0 interrupted iterations
+default   [  28% ] 143/150 VUs  1m55.8s/7m00.0s
+
+running (1m56.9s), 144/150 VUs, 57012 complete and 0 interrupted iterations
+default   [  28% ] 144/150 VUs  1m56.8s/7m00.0s
+
+running (1m57.9s), 146/150 VUs, 58133 complete and 0 interrupted iterations
+default   [  28% ] 146/150 VUs  1m57.8s/7m00.0s
+
+running (1m58.9s), 148/150 VUs, 59267 complete and 0 interrupted iterations
+default   [  28% ] 148/150 VUs  1m58.8s/7m00.0s
+
+running (1m59.9s), 149/150 VUs, 60461 complete and 0 interrupted iterations
+default   [  29% ] 149/150 VUs  1m59.8s/7m00.0s
+
+running (2m00.9s), 150/150 VUs, 61699 complete and 0 interrupted iterations
+default   [  29% ] 150/150 VUs  2m00.8s/7m00.0s
+
+running (2m01.9s), 150/150 VUs, 62946 complete and 0 interrupted iterations
+default   [  29% ] 150/150 VUs  2m01.8s/7m00.0s
+
+running (2m02.9s), 150/150 VUs, 63670 complete and 0 interrupted iterations
+default   [  29% ] 150/150 VUs  2m02.8s/7m00.0s
+
+running (2m03.9s), 150/150 VUs, 64413 complete and 0 interrupted iterations
+default   [  29% ] 150/150 VUs  2m03.8s/7m00.0s
+
+running (2m04.9s), 150/150 VUs, 65019 complete and 0 interrupted iterations
+default   [  30% ] 150/150 VUs  2m04.8s/7m00.0s
+
+running (2m05.9s), 150/150 VUs, 65917 complete and 0 interrupted iterations
+default   [  30% ] 150/150 VUs  2m05.8s/7m00.0s
+
+running (2m06.9s), 150/150 VUs, 67042 complete and 0 interrupted iterations
+default   [  30% ] 150/150 VUs  2m06.8s/7m00.0s
+
+running (2m07.9s), 150/150 VUs, 68060 complete and 0 interrupted iterations
+default   [  30% ] 150/150 VUs  2m07.8s/7m00.0s
+
+running (2m08.9s), 150/150 VUs, 69070 complete and 0 interrupted iterations
+default   [  31% ] 150/150 VUs  2m08.8s/7m00.0s
+
+running (2m09.9s), 150/150 VUs, 70083 complete and 0 interrupted iterations
+default   [  31% ] 150/150 VUs  2m09.8s/7m00.0s
+
+running (2m10.9s), 150/150 VUs, 70841 complete and 0 interrupted iterations
+default   [  31% ] 150/150 VUs  2m10.8s/7m00.0s
+
+running (2m11.9s), 150/150 VUs, 71527 complete and 0 interrupted iterations
+default   [  31% ] 150/150 VUs  2m11.8s/7m00.0s
+
+running (2m12.9s), 150/150 VUs, 72179 complete and 0 interrupted iterations
+default   [  32% ] 150/150 VUs  2m12.8s/7m00.0s
+
+running (2m13.9s), 150/150 VUs, 72656 complete and 0 interrupted iterations
+default   [  32% ] 150/150 VUs  2m13.8s/7m00.0s
+
+running (2m14.9s), 150/150 VUs, 73064 complete and 0 interrupted iterations
+default   [  32% ] 150/150 VUs  2m14.8s/7m00.0s
+
+running (2m15.9s), 150/150 VUs, 73480 complete and 0 interrupted iterations
+default   [  32% ] 150/150 VUs  2m15.8s/7m00.0s
+
+running (2m16.9s), 150/150 VUs, 73967 complete and 0 interrupted iterations
+default   [  33% ] 150/150 VUs  2m16.8s/7m00.0s
+
+running (2m17.9s), 150/150 VUs, 74397 complete and 0 interrupted iterations
+default   [  33% ] 150/150 VUs  2m17.8s/7m00.0s
+
+running (2m18.9s), 150/150 VUs, 74875 complete and 0 interrupted iterations
+default   [  33% ] 150/150 VUs  2m18.8s/7m00.0s
+
+running (2m19.9s), 150/150 VUs, 75333 complete and 0 interrupted iterations
+default   [  33% ] 150/150 VUs  2m19.8s/7m00.0s
+
+running (2m20.9s), 150/150 VUs, 75899 complete and 0 interrupted iterations
+default   [  34% ] 150/150 VUs  2m20.9s/7m00.0s
+
+running (2m21.9s), 150/150 VUs, 76318 complete and 0 interrupted iterations
+default   [  34% ] 150/150 VUs  2m21.8s/7m00.0s
+
+running (2m22.9s), 150/150 VUs, 76871 complete and 0 interrupted iterations
+default   [  34% ] 150/150 VUs  2m22.8s/7m00.0s
+
+running (2m23.9s), 150/150 VUs, 77420 complete and 0 interrupted iterations
+default   [  34% ] 150/150 VUs  2m23.9s/7m00.0s
+
+running (2m24.9s), 150/150 VUs, 78227 complete and 0 interrupted iterations
+default   [  34% ] 150/150 VUs  2m24.8s/7m00.0s
+
+running (2m25.9s), 150/150 VUs, 79305 complete and 0 interrupted iterations
+default   [  35% ] 150/150 VUs  2m25.8s/7m00.0s
+
+running (2m26.9s), 150/150 VUs, 80482 complete and 0 interrupted iterations
+default   [  35% ] 150/150 VUs  2m26.8s/7m00.0s
+
+running (2m27.9s), 150/150 VUs, 81618 complete and 0 interrupted iterations
+default   [  35% ] 150/150 VUs  2m27.8s/7m00.0s
+
+running (2m28.9s), 150/150 VUs, 82709 complete and 0 interrupted iterations
+default   [  35% ] 150/150 VUs  2m28.8s/7m00.0s
+
+running (2m29.9s), 150/150 VUs, 83810 complete and 0 interrupted iterations
+default   [  36% ] 150/150 VUs  2m29.8s/7m00.0s
+
+running (2m30.9s), 150/150 VUs, 85008 complete and 0 interrupted iterations
+default   [  36% ] 150/150 VUs  2m30.8s/7m00.0s
+
+running (2m31.9s), 150/150 VUs, 86167 complete and 0 interrupted iterations
+default   [  36% ] 150/150 VUs  2m31.8s/7m00.0s
+
+running (2m32.9s), 150/150 VUs, 87340 complete and 0 interrupted iterations
+default   [  36% ] 150/150 VUs  2m32.8s/7m00.0s
+
+running (2m33.9s), 150/150 VUs, 88606 complete and 0 interrupted iterations
+default   [  37% ] 150/150 VUs  2m33.8s/7m00.0s
+
+running (2m34.9s), 150/150 VUs, 89671 complete and 0 interrupted iterations
+default   [  37% ] 150/150 VUs  2m34.8s/7m00.0s
+
+running (2m35.9s), 150/150 VUs, 90955 complete and 0 interrupted iterations
+default   [  37% ] 150/150 VUs  2m35.8s/7m00.0s
+
+running (2m36.9s), 150/150 VUs, 92115 complete and 0 interrupted iterations
+default   [  37% ] 150/150 VUs  2m36.8s/7m00.0s
+
+running (2m37.9s), 150/150 VUs, 93379 complete and 0 interrupted iterations
+default   [  38% ] 150/150 VUs  2m37.8s/7m00.0s
+
+running (2m38.9s), 150/150 VUs, 94613 complete and 0 interrupted iterations
+default   [  38% ] 150/150 VUs  2m38.8s/7m00.0s
+
+running (2m39.9s), 150/150 VUs, 95761 complete and 0 interrupted iterations
+default   [  38% ] 150/150 VUs  2m39.8s/7m00.0s
+
+running (2m40.9s), 150/150 VUs, 97022 complete and 0 interrupted iterations
+default   [  38% ] 150/150 VUs  2m40.8s/7m00.0s
+
+running (2m41.9s), 150/150 VUs, 98141 complete and 0 interrupted iterations
+default   [  39% ] 150/150 VUs  2m41.8s/7m00.0s
+
+running (2m42.9s), 150/150 VUs, 98715 complete and 0 interrupted iterations
+default   [  39% ] 150/150 VUs  2m42.8s/7m00.0s
+
+running (2m43.9s), 150/150 VUs, 99269 complete and 0 interrupted iterations
+default   [  39% ] 150/150 VUs  2m43.8s/7m00.0s
+
+running (2m44.9s), 150/150 VUs, 99842 complete and 0 interrupted iterations
+default   [  39% ] 150/150 VUs  2m44.8s/7m00.0s
+
+running (2m45.9s), 150/150 VUs, 101160 complete and 0 interrupted iterations
+default   [  39% ] 150/150 VUs  2m45.8s/7m00.0s
+
+running (2m46.9s), 150/150 VUs, 102518 complete and 0 interrupted iterations
+default   [  40% ] 150/150 VUs  2m46.8s/7m00.0s
+
+running (2m47.9s), 150/150 VUs, 103813 complete and 0 interrupted iterations
+default   [  40% ] 150/150 VUs  2m47.8s/7m00.0s
+
+running (2m48.9s), 150/150 VUs, 105087 complete and 0 interrupted iterations
+default   [  40% ] 150/150 VUs  2m48.8s/7m00.0s
+
+running (2m49.9s), 150/150 VUs, 106409 complete and 0 interrupted iterations
+default   [  40% ] 150/150 VUs  2m49.8s/7m00.0s
+
+running (2m50.9s), 150/150 VUs, 107673 complete and 0 interrupted iterations
+default   [  41% ] 150/150 VUs  2m50.8s/7m00.0s
+
+running (2m51.9s), 150/150 VUs, 108809 complete and 0 interrupted iterations
+default   [  41% ] 150/150 VUs  2m51.8s/7m00.0s
+
+running (2m52.9s), 150/150 VUs, 110074 complete and 0 interrupted iterations
+default   [  41% ] 150/150 VUs  2m52.8s/7m00.0s
+
+running (2m53.9s), 150/150 VUs, 111323 complete and 0 interrupted iterations
+default   [  41% ] 150/150 VUs  2m53.8s/7m00.0s
+
+running (2m54.9s), 150/150 VUs, 112554 complete and 0 interrupted iterations
+default   [  42% ] 150/150 VUs  2m54.8s/7m00.0s
+
+running (2m55.9s), 150/150 VUs, 113767 complete and 0 interrupted iterations
+default   [  42% ] 150/150 VUs  2m55.8s/7m00.0s
+
+running (2m56.9s), 150/150 VUs, 115072 complete and 0 interrupted iterations
+default   [  42% ] 150/150 VUs  2m56.8s/7m00.0s
+
+running (2m57.9s), 150/150 VUs, 116423 complete and 0 interrupted iterations
+default   [  42% ] 150/150 VUs  2m57.8s/7m00.0s
+
+running (2m58.9s), 150/150 VUs, 117752 complete and 0 interrupted iterations
+default   [  43% ] 150/150 VUs  2m58.8s/7m00.0s
+
+running (2m59.9s), 150/150 VUs, 118860 complete and 0 interrupted iterations
+default   [  43% ] 150/150 VUs  2m59.8s/7m00.0s
+
+running (3m00.9s), 150/150 VUs, 120002 complete and 0 interrupted iterations
+default   [  43% ] 150/150 VUs  3m00.8s/7m00.0s
+
+running (3m01.9s), 150/150 VUs, 121256 complete and 0 interrupted iterations
+default   [  43% ] 150/150 VUs  3m01.8s/7m00.0s
+
+running (3m02.9s), 150/150 VUs, 122508 complete and 0 interrupted iterations
+default   [  44% ] 150/150 VUs  3m02.8s/7m00.0s
+
+running (3m03.9s), 150/150 VUs, 123801 complete and 0 interrupted iterations
+default   [  44% ] 150/150 VUs  3m03.8s/7m00.0s
+
+running (3m04.9s), 150/150 VUs, 124902 complete and 0 interrupted iterations
+default   [  44% ] 150/150 VUs  3m04.8s/7m00.0s
+
+running (3m05.9s), 150/150 VUs, 126083 complete and 0 interrupted iterations
+default   [  44% ] 150/150 VUs  3m05.8s/7m00.0s
+
+running (3m06.9s), 150/150 VUs, 127340 complete and 0 interrupted iterations
+default   [  44% ] 150/150 VUs  3m06.8s/7m00.0s
+
+running (3m07.9s), 150/150 VUs, 128675 complete and 0 interrupted iterations
+default   [  45% ] 150/150 VUs  3m07.8s/7m00.0s
+
+running (3m08.9s), 150/150 VUs, 130018 complete and 0 interrupted iterations
+default   [  45% ] 150/150 VUs  3m08.8s/7m00.0s
+
+running (3m09.9s), 150/150 VUs, 131213 complete and 0 interrupted iterations
+default   [  45% ] 150/150 VUs  3m09.8s/7m00.0s
+
+running (3m10.9s), 150/150 VUs, 132360 complete and 0 interrupted iterations
+default   [  45% ] 150/150 VUs  3m10.8s/7m00.0s
+
+running (3m11.9s), 150/150 VUs, 133706 complete and 0 interrupted iterations
+default   [  46% ] 150/150 VUs  3m11.8s/7m00.0s
+
+running (3m12.9s), 150/150 VUs, 135000 complete and 0 interrupted iterations
+default   [  46% ] 150/150 VUs  3m12.8s/7m00.0s
+
+running (3m13.9s), 150/150 VUs, 136290 complete and 0 interrupted iterations
+default   [  46% ] 150/150 VUs  3m13.8s/7m00.0s
+
+running (3m14.9s), 150/150 VUs, 136982 complete and 0 interrupted iterations
+default   [  46% ] 150/150 VUs  3m14.8s/7m00.0s
+
+running (3m15.9s), 150/150 VUs, 137504 complete and 0 interrupted iterations
+default   [  47% ] 150/150 VUs  3m15.8s/7m00.0s
+
+running (3m16.9s), 150/150 VUs, 138001 complete and 0 interrupted iterations
+default   [  47% ] 150/150 VUs  3m16.8s/7m00.0s
+
+running (3m17.9s), 150/150 VUs, 138693 complete and 0 interrupted iterations
+default   [  47% ] 150/150 VUs  3m17.9s/7m00.0s
+
+running (3m18.9s), 150/150 VUs, 139179 complete and 0 interrupted iterations
+default   [  47% ] 150/150 VUs  3m18.8s/7m00.0s
+
+running (3m19.9s), 150/150 VUs, 139707 complete and 0 interrupted iterations
+default   [  48% ] 150/150 VUs  3m19.8s/7m00.0s
+
+running (3m20.9s), 150/150 VUs, 140089 complete and 0 interrupted iterations
+default   [  48% ] 150/150 VUs  3m20.8s/7m00.0s
+
+running (3m21.9s), 150/150 VUs, 140656 complete and 0 interrupted iterations
+default   [  48% ] 150/150 VUs  3m21.8s/7m00.0s
+
+running (3m23.0s), 150/150 VUs, 141361 complete and 0 interrupted iterations
+default   [  48% ] 150/150 VUs  3m22.9s/7m00.0s
+
+running (3m23.9s), 150/150 VUs, 141791 complete and 0 interrupted iterations
+default   [  49% ] 150/150 VUs  3m23.8s/7m00.0s
+
+running (3m24.9s), 150/150 VUs, 142292 complete and 0 interrupted iterations
+default   [  49% ] 150/150 VUs  3m24.8s/7m00.0s
+
+running (3m25.9s), 150/150 VUs, 142837 complete and 0 interrupted iterations
+default   [  49% ] 150/150 VUs  3m25.8s/7m00.0s
+
+running (3m26.9s), 150/150 VUs, 143557 complete and 0 interrupted iterations
+default   [  49% ] 150/150 VUs  3m26.8s/7m00.0s
+
+running (3m27.9s), 150/150 VUs, 144060 complete and 0 interrupted iterations
+default   [  49% ] 150/150 VUs  3m27.8s/7m00.0s
+
+running (3m28.9s), 150/150 VUs, 144590 complete and 0 interrupted iterations
+default   [  50% ] 150/150 VUs  3m28.8s/7m00.0s
+
+running (3m29.9s), 150/150 VUs, 145132 complete and 0 interrupted iterations
+default   [  50% ] 150/150 VUs  3m29.8s/7m00.0s
+
+running (3m30.9s), 150/150 VUs, 146067 complete and 0 interrupted iterations
+default   [  50% ] 150/150 VUs  3m30.8s/7m00.0s
+
+running (3m31.9s), 150/150 VUs, 146795 complete and 0 interrupted iterations
+default   [  50% ] 150/150 VUs  3m31.8s/7m00.0s
+
+running (3m32.9s), 150/150 VUs, 147880 complete and 0 interrupted iterations
+default   [  51% ] 150/150 VUs  3m32.8s/7m00.0s
+
+running (3m33.9s), 150/150 VUs, 148935 complete and 0 interrupted iterations
+default   [  51% ] 150/150 VUs  3m33.8s/7m00.0s
+
+running (3m34.9s), 150/150 VUs, 149921 complete and 0 interrupted iterations
+default   [  51% ] 150/150 VUs  3m34.8s/7m00.0s
+
+running (3m35.9s), 150/150 VUs, 151138 complete and 0 interrupted iterations
+default   [  51% ] 150/150 VUs  3m35.8s/7m00.0s
+
+running (3m36.9s), 150/150 VUs, 152391 complete and 0 interrupted iterations
+default   [  52% ] 150/150 VUs  3m36.8s/7m00.0s
+
+running (3m37.9s), 150/150 VUs, 153339 complete and 0 interrupted iterations
+default   [  52% ] 150/150 VUs  3m37.8s/7m00.0s
+
+running (3m38.9s), 150/150 VUs, 154553 complete and 0 interrupted iterations
+default   [  52% ] 150/150 VUs  3m38.8s/7m00.0s
+
+running (3m39.9s), 150/150 VUs, 155754 complete and 0 interrupted iterations
+default   [  52% ] 150/150 VUs  3m39.8s/7m00.0s
+
+running (3m40.9s), 150/150 VUs, 156860 complete and 0 interrupted iterations
+default   [  53% ] 150/150 VUs  3m40.8s/7m00.0s
+
+running (3m41.9s), 150/150 VUs, 157762 complete and 0 interrupted iterations
+default   [  53% ] 150/150 VUs  3m41.8s/7m00.0s
+
+running (3m42.9s), 150/150 VUs, 159024 complete and 0 interrupted iterations
+default   [  53% ] 150/150 VUs  3m42.8s/7m00.0s
+
+running (3m43.9s), 150/150 VUs, 160369 complete and 0 interrupted iterations
+default   [  53% ] 150/150 VUs  3m43.8s/7m00.0s
+
+running (3m44.9s), 150/150 VUs, 161516 complete and 0 interrupted iterations
+default   [  54% ] 150/150 VUs  3m44.8s/7m00.0s
+
+running (3m45.9s), 150/150 VUs, 162816 complete and 0 interrupted iterations
+default   [  54% ] 150/150 VUs  3m45.8s/7m00.0s
+
+running (3m46.9s), 150/150 VUs, 164147 complete and 0 interrupted iterations
+default   [  54% ] 150/150 VUs  3m46.8s/7m00.0s
+
+running (3m47.9s), 150/150 VUs, 164892 complete and 0 interrupted iterations
+default   [  54% ] 150/150 VUs  3m47.8s/7m00.0s
+
+running (3m48.9s), 150/150 VUs, 165250 complete and 0 interrupted iterations
+default   [  54% ] 150/150 VUs  3m48.8s/7m00.0s
+
+running (3m49.9s), 150/150 VUs, 165567 complete and 0 interrupted iterations
+default   [  55% ] 150/150 VUs  3m49.8s/7m00.0s
+
+running (3m50.9s), 150/150 VUs, 166212 complete and 0 interrupted iterations
+default   [  55% ] 150/150 VUs  3m50.8s/7m00.0s
+
+running (3m51.9s), 150/150 VUs, 167093 complete and 0 interrupted iterations
+default   [  55% ] 150/150 VUs  3m51.8s/7m00.0s
+
+running (3m52.9s), 150/150 VUs, 167672 complete and 0 interrupted iterations
+default   [  55% ] 150/150 VUs  3m52.8s/7m00.0s
+
+running (3m53.9s), 150/150 VUs, 168100 complete and 0 interrupted iterations
+default   [  56% ] 150/150 VUs  3m53.8s/7m00.0s
+
+running (3m54.9s), 150/150 VUs, 168714 complete and 0 interrupted iterations
+default   [  56% ] 150/150 VUs  3m54.8s/7m00.0s
+
+running (3m55.9s), 150/150 VUs, 169654 complete and 0 interrupted iterations
+default   [  56% ] 150/150 VUs  3m55.8s/7m00.0s
+
+running (3m56.9s), 150/150 VUs, 170453 complete and 0 interrupted iterations
+default   [  56% ] 150/150 VUs  3m56.8s/7m00.0s
+
+running (3m57.9s), 150/150 VUs, 171131 complete and 0 interrupted iterations
+default   [  57% ] 150/150 VUs  3m57.8s/7m00.0s
+
+running (3m58.9s), 150/150 VUs, 171823 complete and 0 interrupted iterations
+default   [  57% ] 150/150 VUs  3m58.8s/7m00.0s
+
+running (3m59.9s), 150/150 VUs, 172685 complete and 0 interrupted iterations
+default   [  57% ] 150/150 VUs  3m59.8s/7m00.0s
+
+running (4m00.9s), 150/150 VUs, 173423 complete and 0 interrupted iterations
+default   [  57% ] 150/150 VUs  4m00.8s/7m00.0s
+
+running (4m01.9s), 150/150 VUs, 174004 complete and 0 interrupted iterations
+default   [  58% ] 150/150 VUs  4m01.8s/7m00.0s
+
+running (4m02.9s), 150/150 VUs, 174664 complete and 0 interrupted iterations
+default   [  58% ] 150/150 VUs  4m02.8s/7m00.0s
+
+running (4m03.9s), 150/150 VUs, 175527 complete and 0 interrupted iterations
+default   [  58% ] 150/150 VUs  4m03.8s/7m00.0s
+
+running (4m04.9s), 150/150 VUs, 176308 complete and 0 interrupted iterations
+default   [  58% ] 150/150 VUs  4m04.8s/7m00.0s
+
+running (4m05.9s), 150/150 VUs, 176968 complete and 0 interrupted iterations
+default   [  59% ] 150/150 VUs  4m05.8s/7m00.0s
+
+running (4m06.9s), 150/150 VUs, 177588 complete and 0 interrupted iterations
+default   [  59% ] 150/150 VUs  4m06.8s/7m00.0s
+
+running (4m07.9s), 150/150 VUs, 178544 complete and 0 interrupted iterations
+default   [  59% ] 150/150 VUs  4m07.8s/7m00.0s
+
+running (4m08.9s), 150/150 VUs, 179086 complete and 0 interrupted iterations
+default   [  59% ] 150/150 VUs  4m08.8s/7m00.0s
+
+running (4m09.9s), 150/150 VUs, 179562 complete and 0 interrupted iterations
+default   [  59% ] 150/150 VUs  4m09.8s/7m00.0s
+
+running (4m10.9s), 150/150 VUs, 180046 complete and 0 interrupted iterations
+default   [  60% ] 150/150 VUs  4m10.8s/7m00.0s
+
+running (4m11.9s), 150/150 VUs, 180924 complete and 0 interrupted iterations
+default   [  60% ] 150/150 VUs  4m11.8s/7m00.0s
+
+running (4m12.9s), 150/150 VUs, 181872 complete and 0 interrupted iterations
+default   [  60% ] 150/150 VUs  4m12.8s/7m00.0s
+
+running (4m13.9s), 150/150 VUs, 182420 complete and 0 interrupted iterations
+default   [  60% ] 150/150 VUs  4m13.8s/7m00.0s
+
+running (4m14.9s), 150/150 VUs, 182874 complete and 0 interrupted iterations
+default   [  61% ] 150/150 VUs  4m14.8s/7m00.0s
+
+running (4m15.9s), 150/150 VUs, 183766 complete and 0 interrupted iterations
+default   [  61% ] 150/150 VUs  4m15.8s/7m00.0s
+
+running (4m16.9s), 150/150 VUs, 184715 complete and 0 interrupted iterations
+default   [  61% ] 150/150 VUs  4m16.8s/7m00.0s
+
+running (4m17.9s), 150/150 VUs, 184982 complete and 0 interrupted iterations
+default   [  61% ] 150/150 VUs  4m17.8s/7m00.0s
+
+running (4m18.9s), 150/150 VUs, 185308 complete and 0 interrupted iterations
+default   [  62% ] 150/150 VUs  4m18.8s/7m00.0s
+
+running (4m19.9s), 150/150 VUs, 185776 complete and 0 interrupted iterations
+default   [  62% ] 150/150 VUs  4m19.8s/7m00.0s
+
+running (4m20.9s), 150/150 VUs, 185918 complete and 0 interrupted iterations
+default   [  62% ] 150/150 VUs  4m20.8s/7m00.0s
+
+running (4m21.9s), 150/150 VUs, 186110 complete and 0 interrupted iterations
+default   [  62% ] 150/150 VUs  4m21.8s/7m00.0s
+
+running (4m22.9s), 150/150 VUs, 186351 complete and 0 interrupted iterations
+default   [  63% ] 150/150 VUs  4m22.8s/7m00.0s
+
+running (4m23.9s), 150/150 VUs, 186872 complete and 0 interrupted iterations
+default   [  63% ] 150/150 VUs  4m23.8s/7m00.0s
+
+running (4m24.9s), 150/150 VUs, 187134 complete and 0 interrupted iterations
+default   [  63% ] 150/150 VUs  4m24.8s/7m00.0s
+
+running (4m25.9s), 150/150 VUs, 187407 complete and 0 interrupted iterations
+default   [  63% ] 150/150 VUs  4m25.8s/7m00.0s
+
+running (4m26.9s), 150/150 VUs, 187689 complete and 0 interrupted iterations
+default   [  64% ] 150/150 VUs  4m26.8s/7m00.0s
+
+running (4m27.9s), 150/150 VUs, 188141 complete and 0 interrupted iterations
+default   [  64% ] 150/150 VUs  4m27.8s/7m00.0s
+
+running (4m28.9s), 150/150 VUs, 188414 complete and 0 interrupted iterations
+default   [  64% ] 150/150 VUs  4m28.8s/7m00.0s
+
+running (4m29.9s), 150/150 VUs, 188654 complete and 0 interrupted iterations
+default   [  64% ] 150/150 VUs  4m29.8s/7m00.0s
+
+running (4m30.9s), 150/150 VUs, 188940 complete and 0 interrupted iterations
+default   [  64% ] 150/150 VUs  4m30.8s/7m00.0s
+
+running (4m31.9s), 150/150 VUs, 189425 complete and 0 interrupted iterations
+default   [  65% ] 150/150 VUs  4m31.8s/7m00.0s
+
+running (4m32.9s), 150/150 VUs, 189715 complete and 0 interrupted iterations
+default   [  65% ] 150/150 VUs  4m32.8s/7m00.0s
+
+running (4m33.9s), 150/150 VUs, 189978 complete and 0 interrupted iterations
+default   [  65% ] 150/150 VUs  4m33.8s/7m00.0s
+
+running (4m34.9s), 150/150 VUs, 190244 complete and 0 interrupted iterations
+default   [  65% ] 150/150 VUs  4m34.8s/7m00.0s
+
+running (4m35.9s), 150/150 VUs, 190847 complete and 0 interrupted iterations
+default   [  66% ] 150/150 VUs  4m35.8s/7m00.0s
+
+running (4m36.9s), 150/150 VUs, 191391 complete and 0 interrupted iterations
+default   [  66% ] 150/150 VUs  4m36.8s/7m00.0s
+
+running (4m37.9s), 150/150 VUs, 191926 complete and 0 interrupted iterations
+default   [  66% ] 150/150 VUs  4m37.8s/7m00.0s
+
+running (4m38.9s), 150/150 VUs, 192398 complete and 0 interrupted iterations
+default   [  66% ] 150/150 VUs  4m38.8s/7m00.0s
+
+running (4m39.9s), 150/150 VUs, 193091 complete and 0 interrupted iterations
+default   [  67% ] 150/150 VUs  4m39.8s/7m00.0s
+
+running (4m40.9s), 150/150 VUs, 193956 complete and 0 interrupted iterations
+default   [  67% ] 150/150 VUs  4m40.8s/7m00.0s
+
+running (4m41.9s), 150/150 VUs, 194615 complete and 0 interrupted iterations
+default   [  67% ] 150/150 VUs  4m41.8s/7m00.0s
+
+running (4m42.9s), 150/150 VUs, 195145 complete and 0 interrupted iterations
+default   [  67% ] 150/150 VUs  4m42.8s/7m00.0s
+
+running (4m43.9s), 150/150 VUs, 195828 complete and 0 interrupted iterations
+default   [  68% ] 150/150 VUs  4m43.8s/7m00.0s
+
+running (4m44.9s), 150/150 VUs, 196697 complete and 0 interrupted iterations
+default   [  68% ] 150/150 VUs  4m44.8s/7m00.0s
+
+running (4m45.9s), 150/150 VUs, 197363 complete and 0 interrupted iterations
+default   [  68% ] 150/150 VUs  4m45.8s/7m00.0s
+
+running (4m46.9s), 150/150 VUs, 197955 complete and 0 interrupted iterations
+default   [  68% ] 150/150 VUs  4m46.8s/7m00.0s
+
+running (4m47.9s), 150/150 VUs, 198579 complete and 0 interrupted iterations
+default   [  69% ] 150/150 VUs  4m47.8s/7m00.0s
+
+running (4m48.9s), 150/150 VUs, 199566 complete and 0 interrupted iterations
+default   [  69% ] 150/150 VUs  4m48.8s/7m00.0s
+
+running (4m49.9s), 150/150 VUs, 200178 complete and 0 interrupted iterations
+default   [  69% ] 150/150 VUs  4m49.8s/7m00.0s
+
+running (4m50.9s), 150/150 VUs, 200642 complete and 0 interrupted iterations
+default   [  69% ] 150/150 VUs  4m50.8s/7m00.0s
+
+running (4m51.9s), 150/150 VUs, 200766 complete and 0 interrupted iterations
+default   [  69% ] 150/150 VUs  4m51.8s/7m00.0s
+
+running (4m52.9s), 150/150 VUs, 201511 complete and 0 interrupted iterations
+default   [  70% ] 150/150 VUs  4m52.8s/7m00.0s
+
+running (4m53.9s), 150/150 VUs, 202112 complete and 0 interrupted iterations
+default   [  70% ] 150/150 VUs  4m53.8s/7m00.0s
+
+running (4m54.9s), 150/150 VUs, 202583 complete and 0 interrupted iterations
+default   [  70% ] 150/150 VUs  4m54.8s/7m00.0s
+
+running (4m55.9s), 150/150 VUs, 203033 complete and 0 interrupted iterations
+default   [  70% ] 150/150 VUs  4m55.8s/7m00.0s
+
+running (4m56.9s), 150/150 VUs, 203976 complete and 0 interrupted iterations
+default   [  71% ] 150/150 VUs  4m56.8s/7m00.0s
+
+running (4m57.9s), 150/150 VUs, 204600 complete and 0 interrupted iterations
+default   [  71% ] 150/150 VUs  4m57.8s/7m00.0s
+
+running (4m58.9s), 150/150 VUs, 204982 complete and 0 interrupted iterations
+default   [  71% ] 150/150 VUs  4m58.8s/7m00.0s
+
+running (4m59.9s), 150/150 VUs, 205271 complete and 0 interrupted iterations
+default   [  71% ] 150/150 VUs  4m59.8s/7m00.0s
+
+running (5m00.9s), 150/150 VUs, 206175 complete and 0 interrupted iterations
+default   [  72% ] 150/150 VUs  5m00.8s/7m00.0s
+
+running (5m01.9s), 150/150 VUs, 207077 complete and 0 interrupted iterations
+default   [  72% ] 150/150 VUs  5m01.8s/7m00.0s
+
+running (5m02.9s), 150/150 VUs, 207394 complete and 0 interrupted iterations
+default   [  72% ] 150/150 VUs  5m02.8s/7m00.0s
+
+running (5m03.9s), 150/150 VUs, 207703 complete and 0 interrupted iterations
+default   [  72% ] 150/150 VUs  5m03.8s/7m00.0s
+
+running (5m04.9s), 150/150 VUs, 208523 complete and 0 interrupted iterations
+default   [  73% ] 150/150 VUs  5m04.8s/7m00.0s
+
+running (5m05.9s), 150/150 VUs, 209381 complete and 0 interrupted iterations
+default   [  73% ] 150/150 VUs  5m05.8s/7m00.0s
+
+running (5m06.9s), 150/150 VUs, 209939 complete and 0 interrupted iterations
+default   [  73% ] 150/150 VUs  5m06.8s/7m00.0s
+
+running (5m07.9s), 150/150 VUs, 210649 complete and 0 interrupted iterations
+default   [  73% ] 150/150 VUs  5m07.8s/7m00.0s
+
+running (5m08.9s), 150/150 VUs, 211464 complete and 0 interrupted iterations
+default   [  74% ] 150/150 VUs  5m08.8s/7m00.0s
+
+running (5m09.9s), 150/150 VUs, 212299 complete and 0 interrupted iterations
+default   [  74% ] 150/150 VUs  5m09.8s/7m00.0s
+
+running (5m10.9s), 150/150 VUs, 212921 complete and 0 interrupted iterations
+default   [  74% ] 150/150 VUs  5m10.8s/7m00.0s
+
+running (5m11.9s), 150/150 VUs, 213633 complete and 0 interrupted iterations
+default   [  74% ] 150/150 VUs  5m11.8s/7m00.0s
+
+running (5m12.9s), 150/150 VUs, 214319 complete and 0 interrupted iterations
+default   [  74% ] 150/150 VUs  5m12.8s/7m00.0s
+
+running (5m13.9s), 150/150 VUs, 215241 complete and 0 interrupted iterations
+default   [  75% ] 150/150 VUs  5m13.8s/7m00.0s
+
+running (5m14.9s), 150/150 VUs, 215823 complete and 0 interrupted iterations
+default   [  75% ] 150/150 VUs  5m14.8s/7m00.0s
+
+running (5m15.9s), 150/150 VUs, 216441 complete and 0 interrupted iterations
+default   [  75% ] 150/150 VUs  5m15.8s/7m00.0s
+
+running (5m16.9s), 150/150 VUs, 217296 complete and 0 interrupted iterations
+default   [  75% ] 150/150 VUs  5m16.8s/7m00.0s
+
+running (5m17.9s), 150/150 VUs, 218297 complete and 0 interrupted iterations
+default   [  76% ] 150/150 VUs  5m17.8s/7m00.0s
+
+running (5m18.9s), 150/150 VUs, 219000 complete and 0 interrupted iterations
+default   [  76% ] 150/150 VUs  5m18.8s/7m00.0s
+
+running (5m19.9s), 150/150 VUs, 219505 complete and 0 interrupted iterations
+default   [  76% ] 150/150 VUs  5m19.8s/7m00.0s
+
+running (5m20.9s), 150/150 VUs, 219952 complete and 0 interrupted iterations
+default   [  76% ] 150/150 VUs  5m20.8s/7m00.0s
+
+running (5m21.9s), 150/150 VUs, 220714 complete and 0 interrupted iterations
+default   [  77% ] 150/150 VUs  5m21.8s/7m00.0s
+
+running (5m22.9s), 150/150 VUs, 221129 complete and 0 interrupted iterations
+default   [  77% ] 150/150 VUs  5m22.8s/7m00.0s
+
+running (5m23.9s), 150/150 VUs, 221385 complete and 0 interrupted iterations
+default   [  77% ] 150/150 VUs  5m23.8s/7m00.0s
+
+running (5m24.9s), 150/150 VUs, 221840 complete and 0 interrupted iterations
+default   [  77% ] 150/150 VUs  5m24.8s/7m00.0s
+
+running (5m25.9s), 150/150 VUs, 222143 complete and 0 interrupted iterations
+default   [  78% ] 150/150 VUs  5m25.8s/7m00.0s
+
+running (5m26.9s), 150/150 VUs, 222408 complete and 0 interrupted iterations
+default   [  78% ] 150/150 VUs  5m26.8s/7m00.0s
+
+running (5m27.9s), 150/150 VUs, 222671 complete and 0 interrupted iterations
+default   [  78% ] 150/150 VUs  5m27.8s/7m00.0s
+
+running (5m28.9s), 150/150 VUs, 223050 complete and 0 interrupted iterations
+default   [  78% ] 150/150 VUs  5m28.8s/7m00.0s
+
+running (5m29.9s), 150/150 VUs, 223399 complete and 0 interrupted iterations
+default   [  79% ] 150/150 VUs  5m29.8s/7m00.0s
+
+running (5m30.9s), 150/150 VUs, 223639 complete and 0 interrupted iterations
+default   [  79% ] 150/150 VUs  5m30.8s/7m00.0s
+
+running (5m31.9s), 150/150 VUs, 223875 complete and 0 interrupted iterations
+default   [  79% ] 150/150 VUs  5m31.8s/7m00.0s
+
+running (5m32.9s), 150/150 VUs, 224140 complete and 0 interrupted iterations
+default   [  79% ] 150/150 VUs  5m32.8s/7m00.0s
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": read tcp 10.108.2.2:34814->34.118.233.187:80: read: connection reset by peer"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": read tcp 10.108.2.2:34812->34.118.233.187:80: read: connection reset by peer"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": read tcp 10.108.2.2:33696->34.118.233.187:80: read: connection reset by peer"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": read tcp 10.108.2.2:36152->34.118.233.187:80: read: connection reset by peer"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": read tcp 10.108.2.2:39229->34.118.233.187:80: read: connection reset by peer"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": read tcp 10.108.2.2:42311->34.118.233.187:80: read: connection reset by peer"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": read tcp 10.108.2.2:35526->34.118.233.187:80: read: connection reset by peer"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": read tcp 10.108.2.2:38991->34.118.233.187:80: read: connection reset by peer"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": read tcp 10.108.2.2:34856->34.118.233.187:80: read: connection reset by peer"
+
+running (5m33.9s), 150/150 VUs, 224723 complete and 0 interrupted iterations
+default   [  79% ] 150/150 VUs  5m33.8s/7m00.0s
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:39:59Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+
+running (5m34.9s), 150/150 VUs, 225025 complete and 0 interrupted iterations
+default   [  80% ] 150/150 VUs  5m34.8s/7m00.0s
+
+running (5m35.9s), 150/150 VUs, 225310 complete and 0 interrupted iterations
+default   [  80% ] 150/150 VUs  5m35.9s/7m00.0s
+
+running (5m36.9s), 150/150 VUs, 225640 complete and 0 interrupted iterations
+default   [  80% ] 150/150 VUs  5m36.8s/7m00.0s
+
+running (5m37.9s), 150/150 VUs, 226101 complete and 0 interrupted iterations
+default   [  80% ] 150/150 VUs  5m37.8s/7m00.0s
+
+running (5m38.9s), 150/150 VUs, 226394 complete and 0 interrupted iterations
+default   [  81% ] 150/150 VUs  5m38.8s/7m00.0s
+
+running (5m39.9s), 150/150 VUs, 226642 complete and 0 interrupted iterations
+default   [  81% ] 150/150 VUs  5m39.8s/7m00.0s
+
+running (5m40.9s), 150/150 VUs, 226865 complete and 0 interrupted iterations
+default   [  81% ] 150/150 VUs  5m40.8s/7m00.0s
+
+running (5m41.9s), 150/150 VUs, 227789 complete and 0 interrupted iterations
+default   [  81% ] 150/150 VUs  5m41.8s/7m00.0s
+
+running (5m42.9s), 150/150 VUs, 228090 complete and 0 interrupted iterations
+default   [  82% ] 150/150 VUs  5m42.8s/7m00.0s
+
+running (5m43.9s), 150/150 VUs, 228354 complete and 0 interrupted iterations
+default   [  82% ] 150/150 VUs  5m43.8s/7m00.0s
+
+running (5m44.9s), 150/150 VUs, 228602 complete and 0 interrupted iterations
+default   [  82% ] 150/150 VUs  5m44.8s/7m00.0s
+
+running (5m45.9s), 150/150 VUs, 229419 complete and 0 interrupted iterations
+default   [  82% ] 150/150 VUs  5m45.8s/7m00.0s
+
+running (5m46.9s), 150/150 VUs, 230155 complete and 0 interrupted iterations
+default   [  83% ] 150/150 VUs  5m46.8s/7m00.0s
+
+running (5m47.9s), 150/150 VUs, 230814 complete and 0 interrupted iterations
+default   [  83% ] 150/150 VUs  5m47.8s/7m00.0s
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": read tcp 10.108.2.2:34606->34.118.233.187:80: read: connection reset by peer"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": read tcp 10.108.2.2:58574->34.118.233.187:80: read: connection reset by peer"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": read tcp 10.108.2.2:37004->34.118.233.187:80: read: connection reset by peer"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": read tcp 10.108.2.2:52413->34.118.233.187:80: read: connection reset by peer"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": read tcp 10.108.2.2:52297->34.118.233.187:80: read: connection reset by peer"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": read tcp 10.108.2.2:43372->34.118.233.187:80: read: connection reset by peer"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": read tcp 10.108.2.2:59646->34.118.233.187:80: read: connection reset by peer"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+
+running (5m48.9s), 150/150 VUs, 231512 complete and 0 interrupted iterations
+default   [  83% ] 150/150 VUs  5m48.8s/7m00.0s
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+time="2026-12-09T23:40:14Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial tcp 34.118.233.187:80: connect: connection refused"
+
+running (5m49.9s), 150/150 VUs, 232302 complete and 0 interrupted iterations
+default   [  83% ] 150/150 VUs  5m49.8s/7m00.0s
+
+running (5m50.9s), 150/150 VUs, 232794 complete and 0 interrupted iterations
+default   [  84% ] 150/150 VUs  5m50.8s/7m00.0s
+
+running (5m51.9s), 150/150 VUs, 232923 complete and 0 interrupted iterations
+default   [  84% ] 150/150 VUs  5m51.8s/7m00.0s
+
+running (5m52.9s), 150/150 VUs, 232969 complete and 0 interrupted iterations
+default   [  84% ] 150/150 VUs  5m52.8s/7m00.0s
+
+running (5m53.9s), 150/150 VUs, 232976 complete and 0 interrupted iterations
+default   [  84% ] 150/150 VUs  5m53.8s/7m00.0s
+
+running (5m54.9s), 150/150 VUs, 232976 complete and 0 interrupted iterations
+default   [  84% ] 150/150 VUs  5m54.8s/7m00.0s
+
+running (5m55.9s), 150/150 VUs, 232976 complete and 0 interrupted iterations
+default   [  85% ] 150/150 VUs  5m55.8s/7m00.0s
+
+running (5m56.9s), 150/150 VUs, 232976 complete and 0 interrupted iterations
+default   [  85% ] 150/150 VUs  5m56.8s/7m00.0s
+
+running (5m57.9s), 150/150 VUs, 232976 complete and 0 interrupted iterations
+default   [  85% ] 150/150 VUs  5m57.8s/7m00.0s
+
+running (5m58.9s), 150/150 VUs, 232976 complete and 0 interrupted iterations
+default   [  85% ] 150/150 VUs  5m58.8s/7m00.0s
+
+running (5m59.9s), 150/150 VUs, 232976 complete and 0 interrupted iterations
+default   [  86% ] 150/150 VUs  5m59.8s/7m00.0s
+
+running (6m00.9s), 150/150 VUs, 233001 complete and 0 interrupted iterations
+default   [  86% ] 150/150 VUs  6m00.8s/7m00.0s
+
+running (6m01.9s), 149/150 VUs, 233050 complete and 0 interrupted iterations
+default   [  86% ] 149/150 VUs  6m01.8s/7m00.0s
+
+running (6m02.9s), 149/150 VUs, 233086 complete and 0 interrupted iterations
+default   [  86% ] 149/150 VUs  6m02.8s/7m00.0s
+
+running (6m03.9s), 149/150 VUs, 233126 complete and 0 interrupted iterations
+default   [  87% ] 149/150 VUs  6m03.8s/7m00.0s
+
+running (6m04.9s), 149/150 VUs, 233166 complete and 0 interrupted iterations
+default   [  87% ] 149/150 VUs  6m04.8s/7m00.0s
+
+running (6m05.9s), 149/150 VUs, 233202 complete and 0 interrupted iterations
+default   [  87% ] 149/150 VUs  6m05.8s/7m00.0s
+
+running (6m06.9s), 149/150 VUs, 233242 complete and 0 interrupted iterations
+default   [  87% ] 149/150 VUs  6m06.8s/7m00.0s
+
+running (6m07.9s), 149/150 VUs, 233282 complete and 0 interrupted iterations
+default   [  88% ] 149/150 VUs  6m07.8s/7m00.0s
+
+running (6m08.9s), 149/150 VUs, 233318 complete and 0 interrupted iterations
+default   [  88% ] 149/150 VUs  6m08.8s/7m00.0s
+
+running (6m09.9s), 149/150 VUs, 233358 complete and 0 interrupted iterations
+default   [  88% ] 149/150 VUs  6m09.8s/7m00.0s
+
+running (6m10.9s), 149/150 VUs, 233398 complete and 0 interrupted iterations
+default   [  88% ] 149/150 VUs  6m10.8s/7m00.0s
+
+running (6m11.9s), 149/150 VUs, 233434 complete and 0 interrupted iterations
+default   [  89% ] 149/150 VUs  6m11.8s/7m00.0s
+
+running (6m12.9s), 149/150 VUs, 233474 complete and 0 interrupted iterations
+default   [  89% ] 149/150 VUs  6m12.8s/7m00.0s
+
+running (6m13.9s), 149/150 VUs, 233514 complete and 0 interrupted iterations
+default   [  89% ] 149/150 VUs  6m13.8s/7m00.0s
+
+running (6m14.9s), 149/150 VUs, 233550 complete and 0 interrupted iterations
+default   [  89% ] 149/150 VUs  6m14.8s/7m00.0s
+
+running (6m15.9s), 149/150 VUs, 233590 complete and 0 interrupted iterations
+default   [  89% ] 149/150 VUs  6m15.8s/7m00.0s
+
+running (6m16.9s), 149/150 VUs, 233630 complete and 0 interrupted iterations
+default   [  90% ] 149/150 VUs  6m16.8s/7m00.0s
+
+running (6m17.9s), 149/150 VUs, 233666 complete and 0 interrupted iterations
+default   [  90% ] 149/150 VUs  6m17.8s/7m00.0s
+
+running (6m18.9s), 149/150 VUs, 233706 complete and 0 interrupted iterations
+default   [  90% ] 149/150 VUs  6m18.8s/7m00.0s
+time="2026-12-09T23:40:44Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:44Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:44Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:44Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:44Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:44Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:44Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:44Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:44Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:44Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:44Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:44Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:44Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:44Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:44Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:44Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:44Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:44Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:44Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:44Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:44Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+
+running (6m19.9s), 127/150 VUs, 233914 complete and 0 interrupted iterations
+default   [  90% ] 127/150 VUs  6m19.8s/7m00.0s
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:45Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:46Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:46Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:46Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:46Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:46Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:46Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:46Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:46Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:46Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:46Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:46Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:46Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:46Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:46Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:46Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:46Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:46Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:46Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:46Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:46Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:46Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:46Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:46Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:46Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+
+running (6m20.9s), 111/150 VUs, 234507 complete and 0 interrupted iterations
+default   [  91% ] 111/150 VUs  6m20.8s/7m00.0s
+time="2026-12-09T23:40:46Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:46Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:46Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:46Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:46Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:46Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:46Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:46Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:46Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:46Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:46Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:46Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:47Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:47Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:47Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:47Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:47Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:47Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:47Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+
+running (6m21.9s), 100/150 VUs, 235332 complete and 0 interrupted iterations
+default   [  91% ] 100/150 VUs  6m21.8s/7m00.0s
+time="2026-12-09T23:40:47Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:48Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+
+running (6m22.9s), 097/150 VUs, 236026 complete and 0 interrupted iterations
+default   [  91% ] 097/150 VUs  6m22.8s/7m00.0s
+time="2026-12-09T23:40:48Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:48Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:48Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:40:48Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+
+running (6m23.9s), 093/150 VUs, 236533 complete and 0 interrupted iterations
+default   [  91% ] 093/150 VUs  6m23.8s/7m00.0s
+
+running (6m24.9s), 091/150 VUs, 236974 complete and 0 interrupted iterations
+default   [  92% ] 091/150 VUs  6m24.8s/7m00.0s
+
+running (6m25.9s), 090/150 VUs, 237369 complete and 0 interrupted iterations
+default   [  92% ] 090/150 VUs  6m25.8s/7m00.0s
+
+running (6m26.9s), 088/150 VUs, 237736 complete and 0 interrupted iterations
+default   [  92% ] 088/150 VUs  6m26.8s/7m00.0s
+
+running (6m27.9s), 087/150 VUs, 238065 complete and 0 interrupted iterations
+default   [  92% ] 087/150 VUs  6m27.8s/7m00.0s
+
+running (6m28.9s), 086/150 VUs, 238311 complete and 0 interrupted iterations
+default   [  93% ] 086/150 VUs  6m28.8s/7m00.0s
+
+running (6m29.9s), 084/150 VUs, 238478 complete and 0 interrupted iterations
+default   [  93% ] 084/150 VUs  6m29.8s/7m00.0s
+
+running (6m30.9s), 084/150 VUs, 238607 complete and 0 interrupted iterations
+default   [  93% ] 084/150 VUs  6m30.8s/7m00.0s
+
+running (6m31.9s), 083/150 VUs, 238692 complete and 0 interrupted iterations
+default   [  93% ] 083/150 VUs  6m31.8s/7m00.0s
+
+running (6m32.9s), 083/150 VUs, 238751 complete and 0 interrupted iterations
+default   [  94% ] 083/150 VUs  6m32.8s/7m00.0s
+
+running (6m33.9s), 083/150 VUs, 238790 complete and 0 interrupted iterations
+default   [  94% ] 083/150 VUs  6m33.8s/7m00.0s
+
+running (6m34.9s), 083/150 VUs, 238820 complete and 0 interrupted iterations
+default   [  94% ] 083/150 VUs  6m34.8s/7m00.0s
+
+running (6m35.9s), 083/150 VUs, 238834 complete and 0 interrupted iterations
+default   [  94% ] 083/150 VUs  6m35.8s/7m00.0s
+
+running (6m36.9s), 083/150 VUs, 238834 complete and 0 interrupted iterations
+default   [  94% ] 083/150 VUs  6m36.8s/7m00.0s
+
+running (6m37.9s), 083/150 VUs, 238834 complete and 0 interrupted iterations
+default   [  95% ] 083/150 VUs  6m37.8s/7m00.0s
+
+running (6m38.9s), 083/150 VUs, 238834 complete and 0 interrupted iterations
+default   [  95% ] 083/150 VUs  6m38.8s/7m00.0s
+
+running (6m39.9s), 083/150 VUs, 238834 complete and 0 interrupted iterations
+default   [  95% ] 083/150 VUs  6m39.8s/7m00.0s
+
+running (6m40.9s), 083/150 VUs, 238834 complete and 0 interrupted iterations
+default   [  95% ] 083/150 VUs  6m40.8s/7m00.0s
+
+running (6m41.9s), 083/150 VUs, 238834 complete and 0 interrupted iterations
+default   [  96% ] 083/150 VUs  6m41.8s/7m00.0s
+
+running (6m42.9s), 083/150 VUs, 238834 complete and 0 interrupted iterations
+default   [  96% ] 083/150 VUs  6m42.8s/7m00.0s
+
+running (6m43.9s), 083/150 VUs, 238834 complete and 0 interrupted iterations
+default   [  96% ] 083/150 VUs  6m43.8s/7m00.0s
+
+running (6m44.9s), 083/150 VUs, 238834 complete and 0 interrupted iterations
+default   [  96% ] 083/150 VUs  6m44.8s/7m00.0s
+
+running (6m45.9s), 083/150 VUs, 238834 complete and 0 interrupted iterations
+default   [  97% ] 083/150 VUs  6m45.8s/7m00.0s
+
+running (6m46.9s), 083/150 VUs, 238834 complete and 0 interrupted iterations
+default   [  97% ] 083/150 VUs  6m46.8s/7m00.0s
+
+running (6m47.9s), 083/150 VUs, 238834 complete and 0 interrupted iterations
+default   [  97% ] 083/150 VUs  6m47.8s/7m00.0s
+
+running (6m48.9s), 083/150 VUs, 238834 complete and 0 interrupted iterations
+default   [  97% ] 083/150 VUs  6m48.8s/7m00.0s
+
+running (6m49.9s), 083/150 VUs, 238834 complete and 0 interrupted iterations
+default   [  98% ] 083/150 VUs  6m49.8s/7m00.0s
+time="2026-12-09T23:41:15Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:15Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:16Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+
+running (6m50.9s), 080/150 VUs, 238837 complete and 0 interrupted iterations
+default   [  98% ] 080/150 VUs  6m50.8s/7m00.0s
+time="2026-12-09T23:41:17Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:17Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:17Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:17Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:17Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:17Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:17Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:17Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:17Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+
+running (6m51.9s), 074/150 VUs, 238846 complete and 0 interrupted iterations
+default   [  98% ] 074/150 VUs  6m51.8s/7m00.0s
+time="2026-12-09T23:41:17Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:17Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:17Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:17Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:17Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:17Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:17Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:18Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:18Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:18Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:18Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:18Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:18Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:18Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:18Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:18Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:18Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:18Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:18Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:18Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:18Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:18Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:18Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:18Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:18Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:18Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:18Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+
+running (6m52.9s), 056/150 VUs, 238899 complete and 0 interrupted iterations
+default   [  98% ] 056/150 VUs  6m52.8s/7m00.0s
+time="2026-12-09T23:41:18Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:18Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:18Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:19Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:19Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:19Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+
+running (6m53.9s), 050/150 VUs, 238941 complete and 0 interrupted iterations
+default   [  99% ] 050/150 VUs  6m53.8s/7m00.0s
+time="2026-12-09T23:41:19Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:20Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+
+running (6m54.9s), 046/150 VUs, 238951 complete and 0 interrupted iterations
+default   [  99% ] 046/150 VUs  6m54.8s/7m00.0s
+time="2026-12-09T23:41:20Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:20Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:20Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:21Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:21Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+
+running (6m55.9s), 041/150 VUs, 238956 complete and 0 interrupted iterations
+default   [  99% ] 041/150 VUs  6m55.8s/7m00.0s
+
+running (6m56.9s), 041/150 VUs, 238956 complete and 0 interrupted iterations
+default   [  99% ] 041/150 VUs  6m56.8s/7m00.0s
+time="2026-12-09T23:41:23Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:23Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:23Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:23Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:23Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+
+running (6m57.9s), 036/150 VUs, 238961 complete and 0 interrupted iterations
+default   [  99% ] 036/150 VUs  6m57.8s/7m00.0s
+time="2026-12-09T23:41:23Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:23Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:23Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:23Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:24Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:24Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:24Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:24Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:24Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:24Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+
+running (6m58.9s), 027/150 VUs, 238973 complete and 0 interrupted iterations
+default   [ 100% ] 027/150 VUs  6m58.8s/7m00.0s
+time="2026-12-09T23:41:24Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:25Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:25Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+
+running (6m59.9s), 024/150 VUs, 238985 complete and 0 interrupted iterations
+default   [ 100% ] 024/150 VUs  6m59.8s/7m00.0s
+time="2026-12-09T23:41:25Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:26Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+
+running (7m00.9s), 023/150 VUs, 238986 complete and 0 interrupted iterations
+default ↓ [ 100% ] 024/150 VUs  7m0s
+time="2026-12-09T23:41:26Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:26Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:26Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:27Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+
+running (7m01.9s), 018/150 VUs, 238991 complete and 0 interrupted iterations
+default ↓ [ 100% ] 024/150 VUs  7m0s
+time="2026-12-09T23:41:28Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:28Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:28Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+
+running (7m02.9s), 015/150 VUs, 238994 complete and 0 interrupted iterations
+default ↓ [ 100% ] 024/150 VUs  7m0s
+
+running (7m03.9s), 015/150 VUs, 238994 complete and 0 interrupted iterations
+default ↓ [ 100% ] 024/150 VUs  7m0s
+time="2026-12-09T23:41:30Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:30Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+
+running (7m04.9s), 013/150 VUs, 238996 complete and 0 interrupted iterations
+default ↓ [ 100% ] 024/150 VUs  7m0s
+time="2026-12-09T23:41:31Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:31Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+
+running (7m05.9s), 011/150 VUs, 238998 complete and 0 interrupted iterations
+default ↓ [ 100% ] 024/150 VUs  7m0s
+
+running (7m06.9s), 011/150 VUs, 238998 complete and 0 interrupted iterations
+default ↓ [ 100% ] 024/150 VUs  7m0s
+
+running (7m07.9s), 011/150 VUs, 238998 complete and 0 interrupted iterations
+default ↓ [ 100% ] 024/150 VUs  7m0s
+
+running (7m08.9s), 011/150 VUs, 238998 complete and 0 interrupted iterations
+default ↓ [ 100% ] 024/150 VUs  7m0s
+
+running (7m09.9s), 011/150 VUs, 238998 complete and 0 interrupted iterations
+default ↓ [ 100% ] 024/150 VUs  7m0s
+
+running (7m10.9s), 011/150 VUs, 238998 complete and 0 interrupted iterations
+default ↓ [ 100% ] 024/150 VUs  7m0s
+
+running (7m11.9s), 011/150 VUs, 238998 complete and 0 interrupted iterations
+default ↓ [ 100% ] 024/150 VUs  7m0s
+
+running (7m12.9s), 011/150 VUs, 238998 complete and 0 interrupted iterations
+default ↓ [ 100% ] 024/150 VUs  7m0s
+
+running (7m13.9s), 011/150 VUs, 238998 complete and 0 interrupted iterations
+default ↓ [ 100% ] 024/150 VUs  7m0s
+
+running (7m14.9s), 011/150 VUs, 238998 complete and 0 interrupted iterations
+default ↓ [ 100% ] 024/150 VUs  7m0s
+
+running (7m15.9s), 011/150 VUs, 238998 complete and 0 interrupted iterations
+default ↓ [ 100% ] 024/150 VUs  7m0s
+
+running (7m16.9s), 011/150 VUs, 238998 complete and 0 interrupted iterations
+default ↓ [ 100% ] 024/150 VUs  7m0s
+
+running (7m17.9s), 011/150 VUs, 238998 complete and 0 interrupted iterations
+default ↓ [ 100% ] 024/150 VUs  7m0s
+
+running (7m18.9s), 011/150 VUs, 238998 complete and 0 interrupted iterations
+default ↓ [ 100% ] 024/150 VUs  7m0s
+
+running (7m19.9s), 011/150 VUs, 238998 complete and 0 interrupted iterations
+default ↓ [ 100% ] 024/150 VUs  7m0s
+
+running (7m20.9s), 011/150 VUs, 238998 complete and 0 interrupted iterations
+default ↓ [ 100% ] 024/150 VUs  7m0s
+
+running (7m21.9s), 011/150 VUs, 238998 complete and 0 interrupted iterations
+default ↓ [ 100% ] 024/150 VUs  7m0s
+time="2026-12-09T23:41:47Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:47Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:48Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:48Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:48Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+
+running (7m22.9s), 008/150 VUs, 239001 complete and 0 interrupted iterations
+default ↓ [ 100% ] 024/150 VUs  7m0s
+time="2026-12-09T23:41:48Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:48Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:49Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+time="2026-12-09T23:41:49Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+
+running (7m23.9s), 002/150 VUs, 239007 complete and 0 interrupted iterations
+default ↓ [ 100% ] 024/150 VUs  7m0s
+time="2026-12-09T23:41:49Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+
+running (7m24.9s), 001/150 VUs, 239008 complete and 0 interrupted iterations
+default ↓ [ 100% ] 024/150 VUs  7m0s
+
+running (7m25.9s), 001/150 VUs, 239008 complete and 0 interrupted iterations
+default ↓ [ 100% ] 024/150 VUs  7m0s
+
+running (7m26.9s), 001/150 VUs, 239008 complete and 0 interrupted iterations
+default ↓ [ 100% ] 024/150 VUs  7m0s
+
+running (7m27.9s), 001/150 VUs, 239008 complete and 0 interrupted iterations
+default ↓ [ 100% ] 024/150 VUs  7m0s
+
+running (7m28.9s), 001/150 VUs, 239008 complete and 0 interrupted iterations
+default ↓ [ 100% ] 024/150 VUs  7m0s
+time="2026-12-09T23:41:55Z" level=warning msg="Request Failed" error="Get \"http://asr-flask.default.svc.cluster.local/\": dial: i/o timeout"
+
+running (7m29.8s), 000/150 VUs, 239009 complete and 0 interrupted iterations
+default ✓ [ 100% ] 000/150 VUs  7m0s
+
+
+  █ THRESHOLDS 
+
+    http_req_duration
+    ✓ 'p(95)<2000' p(95)=162.53ms
+
+    http_req_failed
+    ✓ 'rate<0.05' rate=0.23%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 478018 1062.727125/s
+    checks_succeeded...: 99.76% 476884 out of 478018
+    checks_failed......: 0.23%  1134 out of 478018
+
+    ✗ status 200
+      ↳  99% — ✓ 238442 / ✗ 567
+    ✗ devuelve la lista de estudiantes
+      ↳  99% — ✓ 238442 / ✗ 567
+
+    HTTP
+    http_req_duration..............: avg=37.61ms  min=0s       med=12.77ms  p(90)=85.05ms  p(95)=162.53ms max=1.23s 
+      { expected_response:true }...: avg=37.7ms   min=762.38µs med=12.85ms  p(90)=85.19ms  p(95)=163.07ms max=1.23s 
+    http_req_failed................: 0.23%  567 out of 239014
+    http_reqs......................: 239014 531.374678/s
+
+    EXECUTION
+    iteration_duration.............: avg=208.36ms min=100.48ms med=122.52ms p(90)=316.86ms p(95)=456.23ms max=30.12s
+    iterations.....................: 239009 531.363563/s
+    vus............................: 1      min=1             max=150
+    vus_max........................: 150    min=150           max=150
+
+    NETWORK
+    data_received..................: 44 MB  99 kB/s
+    data_sent......................: 22 MB  48 kB/s
+
+
+
+
+running (7m29.8s), 000/150 VUs, 239009 complete and 0 interrupted iterations
+default ✓ [ 100% ] 000/150 VUs  7m0s
