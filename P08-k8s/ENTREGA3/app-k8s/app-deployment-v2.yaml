@@ -22,7 +22,7 @@ spec:
     spec:
       containers:
       - name: asr-flask
-        image: europe-southwest1-docker.pkg.dev/asr-p4-inigo/asr-registry/asr-flask:v2
+        image: europe-southwest1-docker.pkg.dev/asr-p4-inigo-510106/asr-registry/asr-flask:v2
         ports:
         - containerPort: 8080
         env:
