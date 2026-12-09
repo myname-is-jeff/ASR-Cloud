@@ -1,0 +1,8 @@
+# Values del chart istio/gateway: el Service del ingress gateway es un
+# LoadBalancer, así que también lo restringimos a IPs de confianza (requisito 3).
+#   helm install istio-ingressgateway istio/gateway -n istio-system \
+#        -f ENTREGA3/istio-gateway-values.yaml --wait
+service:
+  type: LoadBalancer
+  loadBalancerSourceRanges:
+  - 188.26.196.179/32

@@ -1,0 +1,17 @@
+# LoadBalancer restringido (requisito de seguridad 3): GKE crea la regla de
+# firewall del balanceador solo con estas IPs de origen, no con 0.0.0.0/0
+apiVersion: v1
+kind: Service
+metadata:
+  name: asr-flask
+spec:
+  type: LoadBalancer
+  loadBalancerSourceRanges:
+  - 188.26.196.179/32
+  selector:
+    app: asr-flask
+  ports:
+  - name: http
+    port: 80
+    targetPort: 8080
+    protocol: TCP

@@ -1,0 +1,17 @@
+# Parche para exponer la UI/API de ArgoCD con un LoadBalancer RESTRINGIDO.
+# Se aplica con:
+#   kubectl patch svc argocd-server -n argocd --patch-file ENTREGA2/argocd/argocd-server-lb-patch.yaml
+# IPs permitidas: la nuestra + los rangos IPv4 desde los que GitHub envía los webhooks
+# (https://api.github.com/meta, campo "hooks"; los rangos IPv6 se omiten porque el
+# balanceador solo tiene IPv4). Consultado el 2026-12-08.
+spec:
+  type: LoadBalancer
+  loadBalancerSourceRanges:
+  - 188.26.196.179/32
+  - 192.30.252.0/22
+  - 185.199.108.0/22
+  - 140.82.112.0/20
+  - 143.55.64.0/20
+  - 9.234.106.48/28
+  - 9.234.98.160/28
+  - 9.234.98.176/28

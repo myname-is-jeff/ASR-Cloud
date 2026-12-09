@@ -1,0 +1,46 @@
+# App Flask de la práctica 07. Cambios respecto a la 07:
+#  - image: URI completa (se aplica con "kubectl apply -f" sin sustituir nada)
+#  - requests.cpu: 200m (en vez de 50m). El HPA calcula el % de uso sobre el
+#    request: con 200m cada réplica "ocupa" más en el nodo, así que al escalar
+#    a muchas réplicas dejan de caber en un e2-medium y salta el Cluster Autoscaler.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: asr-flask
+  labels:
+    app: asr-flask
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: asr-flask
+  template:
+    metadata:
+      labels:
+        app: asr-flask
+    spec:
+      containers:
+      - name: asr-flask
+        image: europe-southwest1-docker.pkg.dev/asr-p4-inigo/asr-registry/asr-flask:v1
+        ports:
+        - containerPort: 8080
+        env:
+        - name: REDIS_IP_GCP
+          value: "redis"
+        resources:
+          requests:
+            cpu: "200m"
+            memory: "128Mi"
+          limits:
+            memory: "256Mi"
+        readinessProbe:
+          httpGet:
+            path: /
+            port: 8080
+          initialDelaySeconds: 3
+          periodSeconds: 5
+        livenessProbe:
+          tcpSocket:
+            port: 8080
+          initialDelaySeconds: 10
+          periodSeconds: 10

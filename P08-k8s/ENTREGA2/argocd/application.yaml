@@ -1,0 +1,22 @@
+# Application de ArgoCD: despliega la app Flask + Redis de la P07 desde Git.
+# Fuente de verdad: carpeta P08-k8s/gitops del repo de la materia.
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: asr-flask-redis
+  namespace: argocd
+spec:
+  project: default
+  source:
+    repoURL: https://github.com/myname-is-jeff/ASR-Cloud.git
+    targetRevision: main
+    path: P08-k8s/gitops
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: default
+  syncPolicy:
+    automated:
+      prune: true      # borra del clúster lo que ya no esté en Git
+      selfHeal: true   # deshace los cambios hechos a mano en el clúster
+    syncOptions:
+    - CreateNamespace=true

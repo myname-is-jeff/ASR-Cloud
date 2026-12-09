@@ -1,0 +1,47 @@
+# v1 de la app (la de la práctica 07). Va en un Deployment propio con la label
+# version: v1 en el selector (el selector de un Deployment no se puede cambiar,
+# por eso sustituye al Deployment "asr-flask" de la ENTREGA2; prune lo borra).
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: asr-flask-v1
+  labels:
+    app: asr-flask
+    version: v1
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: asr-flask
+      version: v1
+  template:
+    metadata:
+      labels:
+        app: asr-flask
+        version: v1
+    spec:
+      containers:
+      - name: asr-flask
+        image: europe-southwest1-docker.pkg.dev/asr-p4-inigo/asr-registry/asr-flask:v1
+        ports:
+        - containerPort: 8080
+        env:
+        - name: REDIS_IP_GCP
+          value: "redis"
+        resources:
+          requests:
+            cpu: "100m"
+            memory: "128Mi"
+          limits:
+            memory: "256Mi"
+        readinessProbe:
+          httpGet:
+            path: /
+            port: 8080
+          initialDelaySeconds: 3
+          periodSeconds: 5
+        livenessProbe:
+          tcpSocket:
+            port: 8080
+          initialDelaySeconds: 10
+          periodSeconds: 10

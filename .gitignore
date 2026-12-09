@@ -1,0 +1,28 @@
+# Credenciales y secretos: nunca al repo
+*.pem
+*.key
+*.p12
+*-key.json
+*credentials*.json
+kubeconfig*
+.kube/
+*.secret
+.env
+*webhook-secret*
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+
+# Python / editores / SO
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

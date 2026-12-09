@@ -1,0 +1,32 @@
+# Paso 4: entrada a la app por el ingress gateway de Istio (Envoy).
+# El VirtualService "simple" de este fichero lo sustituye 03-virtual-service-canary.yaml.
+apiVersion: networking.istio.io/v1
+kind: Gateway
+metadata:
+  name: asr-gateway
+spec:
+  selector:
+    istio: ingressgateway        # pods del chart istio/gateway (release istio-ingressgateway)
+  servers:
+  - port:
+      number: 80
+      name: http
+      protocol: HTTP
+    hosts:
+    - "*"
+---
+apiVersion: networking.istio.io/v1
+kind: VirtualService
+metadata:
+  name: asr-flask
+spec:
+  hosts:
+  - "*"
+  gateways:
+  - asr-gateway
+  http:
+  - route:
+    - destination:
+        host: asr-flask.default.svc.cluster.local
+        port:
+          number: 80

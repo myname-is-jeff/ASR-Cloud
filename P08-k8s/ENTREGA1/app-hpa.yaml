@@ -1,0 +1,35 @@
+# HPA sobre asr-flask: mantiene el uso medio de CPU de los pods en torno al 50%
+# de su request (200m → ~100m por pod). Entre 2 y 12 réplicas: 12 x 200m = 2,4 vCPU
+# de requests, que no caben en un solo e2-medium → se disparan CA/NAP.
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata:
+  name: asr-flask
+spec:
+  scaleTargetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: asr-flask
+  minReplicas: 2
+  maxReplicas: 12
+  metrics:
+  - type: Resource
+    resource:
+      name: cpu
+      target:
+        type: Utilization
+        averageUtilization: 50
+  behavior:
+    scaleUp:
+      stabilizationWindowSeconds: 0
+      policies:
+      - type: Percent
+        value: 100
+        periodSeconds: 15
+    scaleDown:
+      # Por defecto son 300 s; con 60 s se ve bajar antes en la práctica
+      stabilizationWindowSeconds: 60
+      policies:
+      - type: Percent
+        value: 50
+        periodSeconds: 30

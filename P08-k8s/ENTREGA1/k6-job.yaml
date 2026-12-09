@@ -1,0 +1,39 @@
+# Job que ejecuta la prueba de carga con la imagen oficial de k6.
+# El script llega montado desde el ConfigMap k6-test-script en /scripts.
+# Resultados al terminar:  kubectl logs job/k6-load-test
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: k6-load-test
+  labels:
+    app: k6-load-test
+spec:
+  backoffLimit: 0              # si falla, no se relanza (no queremos repetir la carga)
+  activeDeadlineSeconds: 900   # corte de seguridad a los 15 min
+  template:
+    metadata:
+      labels:
+        app: k6-load-test
+    spec:
+      restartPolicy: Never
+      containers:
+      - name: k6
+        image: grafana/k6:latest
+        args: ["run", "--summary-trend-stats=avg,min,med,p(90),p(95),max", "/scripts/test-script.js"]
+        env:
+        - name: BASE_URL
+          value: "http://asr-flask.default.svc.cluster.local"
+        resources:
+          requests:
+            cpu: "500m"
+            memory: "256Mi"
+          limits:
+            memory: "1Gi"
+        volumeMounts:
+        - name: script
+          mountPath: /scripts
+          readOnly: true
+      volumes:
+      - name: script
+        configMap:
+          name: k6-test-script
