@@ -21,13 +21,13 @@ fi
 
 paso() { echo -e "\n\e[1;34m==> $*\e[0m"; }
 
-paso "Proyecto, región y zona por defecto"
+paso "Proyecto por defecto y APIs (activarlas tarda un par de minutos la primera vez)"
 gcloud config set project "$PROJECT_ID"
+gcloud services enable compute.googleapis.com container.googleapis.com artifactregistry.googleapis.com
+
+paso "Región y zona por defecto"
 gcloud config set compute/region "$REGION"
 gcloud config set compute/zone "$ZONE"
-
-paso "Habilitando APIs (solo tarda la primera vez)"
-gcloud services enable compute.googleapis.com container.googleapis.com artifactregistry.googleapis.com
 
 # -----------------------------------------------------------------------------
 # 1) Cloud NAT: única salida a internet de los nodos privados
