@@ -1,0 +1,7 @@
+# Finales de línea de Linux (LF) siempre: los scripts y manifiestos se ejecutan en la VM Ubuntu
+* text=auto eol=lf
+*.sh text eol=lf
+*.png binary
+*.jpg binary
+*.pdf binary
+*.docx binary
