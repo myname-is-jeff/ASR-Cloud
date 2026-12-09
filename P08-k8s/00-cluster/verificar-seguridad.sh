@@ -47,7 +47,12 @@ for r in rows:
 '
 
 t "Requisito 4 · Reglas de firewall INGRESS con 0.0.0.0/0 (debe salir vacío)"
+ABIERTAS=$(gcloud compute firewall-rules list \
+  --format="csv[no-heading,separator='|'](name,network.basename(),direction,sourceRanges.list(separator=' '))" |
+  awk -F'|' '$3=="INGRESS" && (" " $4 " ") ~ / 0\.0\.0\.0\/0 / {print "  " $1 "  (" $2 ")  " $4}')
+echo "${ABIERTAS:-  (ninguna regla INGRESS con 0.0.0.0/0)}"
+echo
+echo "Todas las reglas de firewall del proyecto:"
 gcloud compute firewall-rules list \
-  --filter="direction=INGRESS AND sourceRanges:0.0.0.0/0" \
-  --format="table(name,network.basename(),sourceRanges.list())"
+  --format="table(name,network.basename():label=NETWORK,direction,sourceRanges.list():label=SRC_RANGES,allowed[].map().firewall_rule().list():label=ALLOW)"
 echo "(fin)"
