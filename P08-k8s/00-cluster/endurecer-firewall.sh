@@ -21,8 +21,8 @@ IAP_RANGE="35.235.240.0/20"
 # (El filtrado se hace aquí y no con --filter: gcloud no traduce bien las regex a la API.)
 reglas_abiertas() {
   gcloud compute firewall-rules list \
-    --format="csv[no-heading,separator='|'](name,network.basename(),direction,sourceRanges.list(separator=' '))" |
-  awk -F'|' -v net="$NETWORK" '$2==net && $3=="INGRESS" && (" " $4 " ") ~ / 0\.0\.0\.0\/0 / {print $1}'
+    --format="csv[no-heading,separator='|'](name,network.basename(),direction,sourceRanges.list(separator=' '),allowed[].IPProtocol.list(separator=' '))" |
+  awk -F'|' -v net="$NETWORK" '$2==net && $3=="INGRESS" && $5!="" && (" " $4 " ") ~ / 0\.0\.0\.0\/0 / {print $1}'
 }
 
 echo -e "\e[1;34m==> Reglas INGRESS abiertas a 0.0.0.0/0 en la red $NETWORK (antes):\e[0m"
