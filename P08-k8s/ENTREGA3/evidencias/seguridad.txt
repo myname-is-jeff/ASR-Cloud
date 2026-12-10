@@ -1,0 +1,54 @@
+
+[1;33m### Requisito 1a · Nodos sin IP pública (EXTERNAL_IP vacía)[0m
+NAME                                                 ZONE                 INTERNAL_IP  EXTERNAL_IP
+gke-asr-k8s-p08-default-pool-f80abc2c-9mww           europe-southwest1-b  10.204.0.3
+gke-asr-k8s-p08-default-pool-f80abc2c-mm5t           europe-southwest1-b  10.204.0.6
+gke-asr-k8s-p08-nap-e2-standard-2-17j-78495073-r78n  europe-southwest1-b  10.204.0.7
+privateClusterConfig:
+  enablePrivateNodes: true
+  masterIpv4CidrBlock: 172.16.0.32/28
+
+[1;33m### Requisito 1b · Cloud NAT[0m
+logConfig:
+  enable: true
+name: asr-p08-nat
+natIpAllocateOption: AUTO_ONLY
+sourceSubnetworkIpRangesToNat: ALL_SUBNETWORKS_ALL_IP_RANGES
+IP de salida del NAT:
+34.175.36.35
+IP con la que sale un pod a internet (debe coincidir con la del NAT):
+34.175.36.35
+
+[1;33m### Requisito 2 · API server restringido a MI_IP (188.26.196.59/32)[0m
+masterAuthorizedNetworksConfig:
+  cidrBlocks:
+  - cidrBlock: 188.26.196.59/32
+  enabled: true
+  privateEndpointEnforcementEnabled: true
+
+[1;33m### Requisito 3 · Services LoadBalancer y sus IPs permitidas[0m
+NAMESPACE     NAME                  EXTERNAL-IP     LOADBALANCERSOURCERANGES                                                                                                        
+argocd        argocd-server         34.175.200.180  188.26.196.59/32,192.30.252.0/22,185.199.108.0/22,140.82.112.0/20,143.55.64.0/20,9.234.106.48/28,9.234.98.160/28,9.234.98.176/28
+default       asr-flask             34.175.105.115  188.26.196.59/32                                                                                                                
+istio-system  istio-ingressgateway  34.175.11.112   188.26.196.59/32                                                                                                                
+
+[1;33m### Requisito 4 · Reglas de firewall que PERMITEN tráfico desde 0.0.0.0/0 (debe salir vacío)[0m
+  (ninguna regla ALLOW con 0.0.0.0/0)
+
+Todas las reglas de firewall del proyecto (ALLOW = permite, DENY = bloquea):
+NAME                                                           NETWORK  DIRECTION  PRIORITY  SRC_RANGES                                                                                                                        ALLOW                         DENY
+allow-master-to-istiod-asr-k8s-p08                             default  INGRESS    1000      172.16.0.32/28                                                                                                                    tcp:15017
+default-allow-icmp                                             default  INGRESS    65534     188.26.196.59/32,35.235.240.0/20                                                                                                  icmp
+default-allow-internal                                         default  INGRESS    65534     10.128.0.0/9                                                                                                                      tcp:0-65535,udp:0-65535,icmp
+default-allow-rdp                                              default  INGRESS    65534     188.26.196.59/32,35.235.240.0/20                                                                                                  tcp:3389
+default-allow-ssh                                              default  INGRESS    65534     188.26.196.59/32,35.235.240.0/20                                                                                                  tcp:22
+gke-asr-k8s-p08-8311d38d-all                                   default  INGRESS    1000      10.108.0.0/14                                                                                                                     tcp,udp,icmp,esp,ah,sctp
+gke-asr-k8s-p08-8311d38d-vms                                   default  INGRESS    1000      10.128.0.0/9                                                                                                                      icmp,tcp:1-65535,udp:1-65535
+k8s2-2rsojnoc-argocd-argocd-server-gwv0fv18                    default  INGRESS    999       9.234.98.160/28,9.234.98.176/28,188.26.196.59/32,192.30.252.0/22,185.199.108.0/22,140.82.112.0/20,143.55.64.0/20,9.234.106.48/28  tcp:80,tcp:443
+k8s2-2rsojnoc-argocd-argocd-server-gwv0fv18-deny               default  INGRESS    1000      0.0.0.0/0                                                                                                                                                       all
+k8s2-2rsojnoc-default-asr-flask-8uclwhmw                       default  INGRESS    999       188.26.196.59/32                                                                                                                  tcp:80
+k8s2-2rsojnoc-default-asr-flask-8uclwhmw-deny                  default  INGRESS    1000      0.0.0.0/0                                                                                                                                                       all
+k8s2-2rsojnoc-istio-system-istio-ingressgateway-trckl8zq       default  INGRESS    999       188.26.196.59/32                                                                                                                  tcp:80,tcp:443,tcp:15021
+k8s2-2rsojnoc-istio-system-istio-ingressgateway-trckl8zq-deny  default  INGRESS    1000      0.0.0.0/0                                                                                                                                                       all
+k8s2-2rsojnoc-l4-shared-hc-fw                                  default  INGRESS    999       130.211.0.0/22,35.191.0.0/16,209.85.152.0/22,209.85.204.0/22                                                                      tcp:10256
+(fin)
