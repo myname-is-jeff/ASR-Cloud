@@ -1,20 +1,24 @@
-# App Flask de la práctica 07, desplegada por ArgoCD desde este repo (GitOps).
-# Para cambiarla: editar este fichero y hacer push (selfHeal deshace cambios a mano).
+# v1 de la app (la de la práctica 07). Va en un Deployment propio con la label
+# version: v1 en el selector (el selector de un Deployment no se puede cambiar,
+# por eso sustituye al Deployment "asr-flask" de la ENTREGA2; prune lo borra).
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: asr-flask
+  name: asr-flask-v1
   labels:
     app: asr-flask
+    version: v1
 spec:
-  replicas: 3
+  replicas: 2
   selector:
     matchLabels:
       app: asr-flask
+      version: v1
   template:
     metadata:
       labels:
         app: asr-flask
+        version: v1
     spec:
       containers:
       - name: asr-flask

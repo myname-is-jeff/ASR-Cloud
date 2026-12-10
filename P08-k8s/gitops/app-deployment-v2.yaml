@@ -1,0 +1,47 @@
+# v2 (canary): código de ENTREGA3/app-v2. Guarda el estudiante como JSON completo,
+# añade la cabecera X-App-Version: v2 y el endpoint /version. Comparte el
+# Service asr-flask (selector app: asr-flask) y el mismo Redis que la v1.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: asr-flask-v2
+  labels:
+    app: asr-flask
+    version: v2
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: asr-flask
+      version: v2
+  template:
+    metadata:
+      labels:
+        app: asr-flask
+        version: v2
+    spec:
+      containers:
+      - name: asr-flask
+        image: europe-southwest1-docker.pkg.dev/asr-p4-inigo-510106/asr-registry/asr-flask:v2
+        ports:
+        - containerPort: 8080
+        env:
+        - name: REDIS_IP_GCP
+          value: "redis"
+        resources:
+          requests:
+            cpu: "100m"
+            memory: "128Mi"
+          limits:
+            memory: "256Mi"
+        readinessProbe:
+          httpGet:
+            path: /
+            port: 8080
+          initialDelaySeconds: 3
+          periodSeconds: 5
+        livenessProbe:
+          tcpSocket:
+            port: 8080
+          initialDelaySeconds: 10
+          periodSeconds: 10

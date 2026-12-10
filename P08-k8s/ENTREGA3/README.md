@@ -21,11 +21,13 @@ source 00-cluster/config.env
 # 1) Instalar Istio con Helm (la regla de firewall va ANTES: sin ella el gateway no arranca,
 #    porque su pod necesita la inyección y el webhook de istiod daría timeout)
 bash ENTREGA3/firewall-istio.sh
-helm repo add istio https://istio-release.storage.googleapis.com/charts && helm repo update
+# Istio ya no publica sus charts en istio-release.storage.googleapis.com (devuelve 403):
+# desde 2026 están como artefactos OCI en ghcr.io/istio/release/charts (no hace falta "helm repo add").
+# Ver https://istio.io/latest/blog/2026/retirement-of-gcp/
 kubectl create namespace istio-system
-helm install istio-base istio/base -n istio-system --wait
-helm install istiod istio/istiod -n istio-system --wait
-helm install istio-ingressgateway istio/gateway -n istio-system -f ENTREGA3/istio-gateway-values.yaml --wait
+helm install istio-base oci://ghcr.io/istio/release/charts/base -n istio-system --wait
+helm install istiod oci://ghcr.io/istio/release/charts/istiod -n istio-system --wait
+helm install istio-ingressgateway oci://ghcr.io/istio/release/charts/gateway -n istio-system -f ENTREGA3/istio-gateway-values.yaml --wait
 kubectl get pods,svc -n istio-system                 # Running + EXTERNAL-IP  → captura
 
 # 2) Inyección automática de sidecars en el namespace de la app.
@@ -114,7 +116,7 @@ transición.
 
 ```bash
 kubectl delete -f ENTREGA3/istio/
-helm uninstall istio-ingressgateway -n istio-system
+helm uninstall istio-ingressgateway -n istio-system   # orden inverso a la instalación
 helm uninstall istiod -n istio-system
 helm uninstall istio-base -n istio-system
 kubectl get crd -o name | grep 'istio.io' | xargs -r kubectl delete
