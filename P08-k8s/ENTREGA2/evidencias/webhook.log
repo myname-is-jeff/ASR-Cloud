@@ -1,0 +1,7 @@
+{"level":"warning","msg":"DockerHub webhook secret is not configured; DockerHub webhook support is disabled","time":"2026-12-10T00:31:22Z"}
+{"level":"info","msg":"Webhook handler started","time":"2026-12-10T00:33:53Z"}
+{"level":"info","msg":"Ignoring webhook event","time":"2026-12-10T00:33:53Z"}
+{"level":"info","msg":"Webhook handler completed in 250.96µs","time":"2026-12-10T00:33:53Z"}
+{"level":"info","msg":"Webhook handler started","time":"2026-12-10T00:36:19Z"}
+{"app-namespace":"argocd","application":"asr-flask-redis","level":"info","msg":"refreshing app from webhook","project":"default","time":"2026-12-10T00:36:19Z"}
+{"level":"info","msg":"Webhook handler completed in 792.08µs","time":"2026-12-10T00:36:19Z"}
